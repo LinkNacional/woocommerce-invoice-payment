@@ -4,7 +4,7 @@ Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: subscription, invoice, payment, recorrente, faturas
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 2.14.0
+Stable tag: 2.14.1
 Requires PHP: 8.2
 License: GPL-3.0+
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
@@ -117,6 +117,9 @@ The Invoice Payment for WooCommerce plugin is now live and working.
 6. Edit details of your subscription.
 
 == Changelog ==
+
+= 2.14.1 = *12/14/2026*
+* Fix: Restricts admin quote actions to users with manage_woocommerce, validates that the order is a quote in an allowed status and uses a dedicated nonce.
 
 = 2.14.0 = *10/20/2026*
 * Tweak: Subscriptions for variable products (per-variation interval and invoice limit).
@@ -336,6 +339,9 @@ The Invoice Payment for WooCommerce plugin is now live and working.
 * Plugin launch.
 
 == Upgrade Notice ==
+= 2.14.1 =
+* Security fix for admin quote actions (capability check, quote status validation and dedicated nonce). Update as soon as possible.
+
 = 2.14.0 =
 * Security fix for email OTP login and subscription support for variable products. Update as soon as possible.
 

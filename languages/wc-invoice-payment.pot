@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Link Invoice Payment for WooCommerce 2.14.0\n"
+"Project-Id-Version: Link Invoice Payment for WooCommerce 2.14.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/invoice-payment-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1049,6 +1049,10 @@ msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:3716
 msgid "Failed to create invoice: "
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:3626
+msgid "This quote cannot be changed in its current status"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:3751

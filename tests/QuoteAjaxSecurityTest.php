@@ -43,7 +43,7 @@ final class QuoteAjaxSecurityTest extends TestCase {
 	}
 
 	private function admin(): WcPaymentInvoiceAdmin {
-		return new WcPaymentInvoiceAdmin( 'wc-invoice-payment', '2.14.0' );
+		return new WcPaymentInvoiceAdmin( 'wc-invoice-payment', '2.14.1' );
 	}
 
 	/**
