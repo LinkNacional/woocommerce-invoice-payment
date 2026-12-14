@@ -856,7 +856,8 @@ final class WcPaymentInvoiceAdmin
         // Localize script for AJAX and translations
         wp_localize_script($this->plugin_name . '-edit', 'wcip_ajax', array(
             'ajax_url' => admin_url('admin-ajax.php'),
-            'nonce' => wp_create_nonce('wp_rest')
+            'nonce' => wp_create_nonce('wp_rest'),
+            'quoteNonce' => wp_create_nonce('lkn_wcip_quote_actions')
         ));
         wp_localize_script($this->plugin_name . '-edit', 'wcip_i18n', array(
             'confirmApproveQuote' => __('Are you sure you want to approve this quote?', 'wc-invoice-payment'),
@@ -1682,7 +1683,8 @@ final class WcPaymentInvoiceAdmin
         // Localize script for AJAX and translations
         wp_localize_script($this->plugin_name . '-edit', 'wcip_ajax', array(
             'ajax_url' => admin_url('admin-ajax.php'),
-            'nonce' => wp_create_nonce('wp_rest')
+            'nonce' => wp_create_nonce('wp_rest'),
+            'quoteNonce' => wp_create_nonce('lkn_wcip_quote_actions')
         ));
         wp_localize_script($this->plugin_name . '-edit', 'wcip_i18n', array(
             'confirmApproveQuote' => __('Are you sure you want to approve this quote?', 'wc-invoice-payment'),
@@ -3588,31 +3590,55 @@ final class WcPaymentInvoiceAdmin
     }
 
     /**
+     * Valida capability, nonce dedicado e se o pedido é um orçamento em status permitido.
+     *
+     * @param string[] $allowed_statuses Status sem o prefixo wc-.
+     * @return \WC_Order|null
+     */
+    private function lkn_wcip_get_authorized_quote_order(array $allowed_statuses)
+    {
+        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
+        $nonce = isset($_POST['security']) ? sanitize_text_field(wp_unslash($_POST['security'])) : '';
+        if (!current_user_can('manage_woocommerce') || !wp_verify_nonce($nonce, 'lkn_wcip_quote_actions')) {
+            wp_send_json_error(__('Security check failed', 'wc-invoice-payment'));
+            return null;
+        }
+
+        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with intval
+        $quote_id = isset($_POST['quote_id']) ? intval($_POST['quote_id']) : 0;
+        if (!$quote_id) {
+            wp_send_json_error(__('Invalid quote ID', 'wc-invoice-payment'));
+            return null;
+        }
+
+        $order = wc_get_order($quote_id);
+        if (!$order) {
+            wp_send_json_error(__('Quote not found', 'wc-invoice-payment'));
+            return null;
+        }
+
+        if ($order->get_meta('lkn_is_quote') !== 'yes') {
+            wp_send_json_error(__('This is not a quote', 'wc-invoice-payment'));
+            return null;
+        }
+
+        if (!in_array($order->get_status(), $allowed_statuses, true)) {
+            wp_send_json_error(__('This quote cannot be changed in its current status', 'wc-invoice-payment'));
+            return null;
+        }
+
+        return $order;
+    }
+
+    /**
      * AJAX handler to approve quote - changes status from pending to awaiting
      * 
      * @since 1.0.0
      */
     public function ajax_approve_quote(): void
     {
-        // Verify nonce
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
-        if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['security'])), 'wp_rest')) {
-            wp_send_json_error(__('Security check failed', 'wc-invoice-payment'));
-            return;
-        }
-
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with intval
-        $quote_id = intval($_POST['quote_id']);
-
-        if (!$quote_id) {
-            wp_send_json_error(__('Invalid quote ID', 'wc-invoice-payment'));
-            return;
-        }
-
-        $order = wc_get_order($quote_id);
-
-        if (!$order) {
-            wp_send_json_error(__('Quote not found', 'wc-invoice-payment'));
+        $order = $this->lkn_wcip_get_authorized_quote_order(array('quote-request', 'quote-pending', 'quote-draft'));
+        if (null === $order) {
             return;
         }
 
@@ -3629,25 +3655,8 @@ final class WcPaymentInvoiceAdmin
 
     public function ajax_approve_quote_only(): void
     {
-        // Verify nonce
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
-        if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['security'])), 'wp_rest')) {
-            wp_send_json_error(__('Security check failed', 'wc-invoice-payment'));
-            return;
-        }
-
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with intval
-        $quote_id = intval($_POST['quote_id']);
-
-        if (!$quote_id) {
-            wp_send_json_error(__('Invalid quote ID', 'wc-invoice-payment'));
-            return;
-        }
-
-        $order = wc_get_order($quote_id);
-
-        if (!$order) {
-            wp_send_json_error(__('Quote not found', 'wc-invoice-payment'));
+        $order = $this->lkn_wcip_get_authorized_quote_order(array('quote-awaiting'));
+        if (null === $order) {
             return;
         }
 
@@ -3675,28 +3684,11 @@ final class WcPaymentInvoiceAdmin
      */
     public function ajax_create_invoice(): void
     {
-        // Verify nonce
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
-        if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['security'])), 'wp_rest')) {
-            wp_send_json_error(__('Security check failed', 'wc-invoice-payment'));
+        $quote_order = $this->lkn_wcip_get_authorized_quote_order(array('quote-approved', 'quote-request'));
+        if (null === $quote_order) {
             return;
         }
 
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with intval
-        $quote_id = intval($_POST['quote_id']);
-
-        if (!$quote_id) {
-            wp_send_json_error(__('Invalid quote ID', 'wc-invoice-payment'));
-            return;
-        }
-
-        $quote_order = wc_get_order($quote_id);
-
-        if (!$quote_order) {
-            wp_send_json_error(__('Quote not found', 'wc-invoice-payment'));
-            return;
-        }
-        
         // Only update status if not already approved
         if ($quote_order->get_status() !== 'quote-approved') {
             $quote_order->update_status('quote-approved');
@@ -3724,31 +3716,8 @@ final class WcPaymentInvoiceAdmin
      */
     public function ajax_send_quote_email(): void
     {
-        // Verify nonce
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
-        if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['security'])), 'wp_rest')) {
-            wp_send_json_error(__('Security check failed', 'wc-invoice-payment'));
-            return;
-        }
-
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with intval
-        $quote_id = intval($_POST['quote_id']);
-
-        if (!$quote_id) {
-            wp_send_json_error(__('Invalid quote ID', 'wc-invoice-payment'));
-            return;
-        }
-
-        $order = wc_get_order($quote_id);
-
-        if (!$order) {
-            wp_send_json_error(__('Quote not found', 'wc-invoice-payment'));
-            return;
-        }
-
-        // Verify it's a quote
-        if ($order->get_meta('lkn_is_quote') !== 'yes') {
-            wp_send_json_error(__('This is not a quote', 'wc-invoice-payment'));
+        $order = $this->lkn_wcip_get_authorized_quote_order(array('quote-awaiting', 'quote-approved'));
+        if (null === $order) {
             return;
         }
 
@@ -4218,7 +4187,8 @@ final class WcPaymentInvoiceAdmin
         // Localize script to provide ajaxurl
         wp_localize_script($this->plugin_name . '-edit', 'wcip_ajax', array(
             'ajax_url' => admin_url('admin-ajax.php'),
-            'nonce' => wp_create_nonce('wp_rest')
+            'nonce' => wp_create_nonce('wp_rest'),
+            'quoteNonce' => wp_create_nonce('lkn_wcip_quote_actions')
         ));
 
         // Localize script for translations
