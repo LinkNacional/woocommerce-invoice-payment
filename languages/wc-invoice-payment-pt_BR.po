@@ -2,7 +2,7 @@
 # Fonte de verdade no repositório. Importar em https://translate.wordpress.org/projects/wp-plugins/invoice-payment-for-woocommerce/
 msgid ""
 msgstr ""
-"Project-Id-Version: Link Invoice Payment for WooCommerce 2.14.0\n"
+"Project-Id-Version: Link Invoice Payment for WooCommerce 2.14.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/invoice-payment-for-woocommerce\n"
 "POT-Creation-Date: 2026-10-20T12:08:04+00:00\n"
 "PO-Revision-Date: 2026-10-20 09:10-0300\n"
@@ -821,6 +821,9 @@ msgstr "Fatura criada com sucesso"
 
 msgid "Failed to create invoice: "
 msgstr "Falha ao criar a fatura: "
+
+msgid "This quote cannot be changed in its current status"
+msgstr "Este orçamento não pode ser alterado no status atual."
 
 msgid "This is not a quote"
 msgstr "Este pedido não é um orçamento"

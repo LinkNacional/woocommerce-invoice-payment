@@ -136,7 +136,7 @@ function lkn_wcip_approve_quote(quoteId) {
   button.disabled = true;
 
   // Get nonce from the page
-  const nonce = document.getElementById('wcip_rest_nonce').value;
+  const nonce = (wcip_ajax && wcip_ajax.quoteNonce) || document.getElementById('wcip_rest_nonce').value;
 
   // Make AJAX request
   jQuery.ajax({
@@ -183,7 +183,7 @@ function lkn_wcip_create_invoice(quoteId) {
   }
 
   // Get nonce from the page
-  const nonce = document.getElementById('wcip_rest_nonce').value;
+  const nonce = (wcip_ajax && wcip_ajax.quoteNonce) || document.getElementById('wcip_rest_nonce').value;
 
   // Make AJAX request
   jQuery.ajax({
@@ -233,7 +233,7 @@ function lkn_wcip_send_quote_email(quoteId, skipConfirm = false, callback = null
   }
 
   // Get nonce from the page
-  const nonce = document.getElementById('wcip_rest_nonce').value;
+  const nonce = (wcip_ajax && wcip_ajax.quoteNonce) || document.getElementById('wcip_rest_nonce').value;
 
   // Make AJAX request
   jQuery.ajax({
@@ -288,7 +288,7 @@ function lkn_wcip_approve_quote_only(quoteId) {
   button.disabled = true;
 
   // Get nonce from the page
-  const nonce = document.getElementById('wcip_rest_nonce').value;
+  const nonce = (wcip_ajax && wcip_ajax.quoteNonce) || document.getElementById('wcip_rest_nonce').value;
 
   // Make AJAX request
   jQuery.ajax({

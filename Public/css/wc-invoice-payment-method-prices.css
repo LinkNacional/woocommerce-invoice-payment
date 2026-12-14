@@ -238,49 +238,61 @@ p.price:has(.wc-invoice-prices-disclaimer) {
     flex-wrap: wrap;
     gap: 0;
 }
+/* !important: temas e o hint.css do GiveWP usam [class*="hint--"] com a mesma
+   especificidade e reescrevem o balãozinho; sem isso o tema ganha. */
 .wc-invoice-prices-disclaimer {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 16px;
-    height: 16px;
-    border-radius: 50%;
-    background: #adb5bd;
-    color: #fff;
-    font-size: 10px;
-    font-weight: 700;
-    line-height: 1;
-    cursor: help;
-    z-index: 9999;
-    margin-left: 4px;
-    vertical-align: middle;
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 16px !important;
+    height: 16px !important;
+    border-radius: 50% !important;
+    background: #adb5bd !important;
+    color: #fff !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    cursor: help !important;
+    z-index: 9999 !important;
+    margin-left: 4px !important;
+    vertical-align: middle !important;
+}
+/* O hint.css injeta uma seta via ::before; aqui ela não deve existir. */
+.wc-invoice-prices-disclaimer::before {
+    content: none !important;
+    display: none !important;
+    border: 0 !important;
 }
 .wc-invoice-prices-disclaimer::after {
-    content: attr(data-tooltip);
-    position: absolute;
-    bottom: calc(100% + 6px);
-    right: 0;
-    background: #333;
-    color: #fff;
-    font-size: 11px;
-    font-weight: 400;
-    line-height: 1.4;
-    padding: 6px 10px;
-    border-radius: 4px;
-    max-width: 260px;
-    width: max-content;
-    white-space: normal;
-    text-align: left;
-    pointer-events: none;
-    z-index: 10000;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.15s ease 0.2s, visibility 0.15s ease 0.2s;
+    content: attr(data-tooltip) !important;
+    position: absolute !important;
+    bottom: calc(100% + 6px) !important;
+    right: 0 !important;
+    left: auto !important;
+    transform: none !important;
+    background: #333 !important;
+    color: #fff !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+    padding: 6px 10px !important;
+    border-radius: 4px !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    max-width: 260px !important;
+    width: max-content !important;
+    white-space: normal !important;
+    text-align: left !important;
+    pointer-events: none !important;
+    z-index: 10000 !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transition: opacity 0.15s ease 0.2s, visibility 0.15s ease 0.2s !important;
 }
 .wc-invoice-prices-disclaimer:hover::after {
-    opacity: 1;
-    visibility: visible;
+    opacity: 1 !important;
+    visibility: visible !important;
 }
 
 /* ==============================================

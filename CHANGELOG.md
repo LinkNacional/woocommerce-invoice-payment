@@ -1,3 +1,6 @@
+# 2.14.1 - 14/12/2026
+* Correção: Restringe as ações administrativas de orçamento a usuários com manage_woocommerce, valida que o pedido é um orçamento em status permitido e usa nonce dedicado.
+
 # 2.14.0 - 20/10/2026
 * Ajuste: Assinaturas em produtos variáveis (cadência e limite de faturas por variação).
 * Ajuste: Assinatura agendada e cobrada em pedidos pagos (processing), não só em pedidos concluídos.

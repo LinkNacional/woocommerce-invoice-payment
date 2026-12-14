@@ -264,6 +264,15 @@ msgstr "Adicione uma nova fatura utilizando nosso conveniente gerador de faturas
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
+"<em>12/14/2026</em>\n"
+"* Fix: Restricts admin quote actions to users with manage_woocommerce, validates that the order is a quote in an allowed status and uses a dedicated nonce."
+msgstr ""
+"`<em>14/12/2026</em>`  \n"
+"* Correção: Restringe as ações administrativas de orçamento a usuários com manage_woocommerce, valida que o pedido é um orçamento em status permitido e usa nonce dedicado."
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
 "<em>10/20/2026</em>\n"
 "* Tweak: Subscriptions for variable products (per-variation interval and invoice limit).\n"
 "* Tweak: Subscriptions are scheduled and charged on paid orders (processing), not only on completed ones.\n"
