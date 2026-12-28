@@ -217,6 +217,7 @@
             },
             body: JSON.stringify({
                 orderId: parseInt(btn.data('order-id')),
+                orderKey: btn.data('order-key') || '',
                 partialAmount: parseFloat(btn.data('amount')),
                 userId: CONFIG.userId || 0
             })
@@ -239,6 +240,7 @@
             },
             body: JSON.stringify({
                 orderId: parseInt(btn.data('order-id')),
+                orderKey: btn.data('order-key') || '',
                 pendingChildId: parseInt(btn.data('pending-child-id')),
                 userId: CONFIG.userId || 0
             })
@@ -518,7 +520,7 @@
             method: 'POST',
             contentType: 'application/json',
             headers: { 'X-WP-Nonce': nonce || '' },
-            data: JSON.stringify({ orderId: orderId }),
+            data: JSON.stringify({ orderId: orderId, orderKey: btn.data('order-key') || '' }),
             success: function () {
                 location.reload();
             },

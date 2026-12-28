@@ -77,7 +77,7 @@ final class QuoteOwnershipSecurityTest extends TestCase {
 	 * @return array<string, mixed>|null
 	 */
 	private function call_frontend( string $method, string $nonce, array $post = array() ): ?array {
-		$admin = new WcPaymentInvoiceAdmin( 'wc-invoice-payment', '2.14.2' );
+		$admin = new WcPaymentInvoiceAdmin( 'wc-invoice-payment', '2.14.3' );
 
 		$_POST = array_merge(
 			array(

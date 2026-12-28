@@ -24,7 +24,7 @@ final class WcPaymentInvoiceEndpoint {
         register_rest_route('invoice_payments', '/resume_partial/(?P<id>\d+)', array(
             'methods'  => 'GET',
             'callback' => array($this, 'resumePartialRedirect'),
-            'permission_callback' => '__return_true',
+            'permission_callback' => array($this, 'checkResumePartialPermission'),
         ));
     }
     
@@ -39,8 +39,8 @@ final class WcPaymentInvoiceEndpoint {
         }
 
         $parameters = $request->get_params();
-        $order_id = isset($parameters['orderId']) ? intval($parameters['orderId']) : 0;
-        $user_id  = isset($parameters['userId']) ? intval($parameters['userId']) : 0;
+        $order_id  = isset($parameters['orderId']) ? intval($parameters['orderId']) : 0;
+        $order_key = isset($parameters['orderKey']) ? sanitize_text_field(wp_unslash($parameters['orderKey'])) : '';
 
         // Verificar se o pedido existe
         if (!$order_id) {
@@ -52,28 +52,24 @@ final class WcPaymentInvoiceEndpoint {
             return new \WP_Error('order_not_found', __('Order not found.', 'wc-invoice-payment'), array('status' => 404));
         }
 
-        $current_user_id = get_current_user_id();
-        
-        // Se usuário está logado, verificar se é o dono do pedido ou admin
-        if ($current_user_id > 0) {
-            if (current_user_can('manage_woocommerce') || $current_user_id == $order->get_customer_id()) {
-                return true;
-            }
+        if (!$this->userCanManageOrder($order, $order_key)) {
             return new \WP_Error('insufficient_permission', __('You do not have permission to create partial payments for this order.', 'wc-invoice-payment'), array('status' => 403));
         }
 
-        // Para usuários não logados, validações mais flexíveis
-        // Verificar se o user_id fornecido corresponde ao dono do pedido
-        if ($user_id != $order->get_customer_id()) {
-            return new \WP_Error('user_mismatch', __('User does not match the order owner.', 'wc-invoice-payment'), array('status' => 403));
-        }
-
-        // Validação adicional: verificar se é um pedido recente (últimas 24 horas) ou há uma sessão válida
-        if (!$this->isRecentOrderOrValidSession($order)) {
-            return new \WP_Error('order_access_denied', __('Access denied: order too old or invalid session.', 'wc-invoice-payment'), array('status' => 403));
-        }
-
         return true;
+    }
+
+    /**
+     * Prova de posse do pedido: admin, dono logado ou order key válida (guest).
+     */
+    private function userCanManageOrder($order, string $order_key): bool {
+        $current_user_id = get_current_user_id();
+
+        if ($current_user_id > 0 && (current_user_can('manage_woocommerce') || $current_user_id == $order->get_customer_id())) {
+            return true;
+        }
+
+        return $order_key !== '' && hash_equals((string) $order->get_order_key(), $order_key);
     }
 
     /**
@@ -105,79 +101,13 @@ final class WcPaymentInvoiceEndpoint {
             return new \WP_Error('invalid_partial_order', __('Partial order not found or invalid.', 'wc-invoice-payment'), array('status' => 404));
         }
 
-        $current_user_id = get_current_user_id();
-        
-        // Se usuário está logado, verificar se é o dono do pedido ou admin
-        if ($current_user_id > 0) {
-            if (current_user_can('manage_woocommerce') || $current_user_id == $partial_order->get_customer_id()) {
-                return true;
-            }
+        $order_key = isset($params['orderKey']) ? sanitize_text_field(wp_unslash($params['orderKey'])) : '';
+
+        if (!$this->userCanManageOrder($partial_order, $order_key)) {
             return new \WP_Error('insufficient_permission', __('You do not have permission to cancel this partial payment.', 'wc-invoice-payment'), array('status' => 403));
         }
 
-        // Para usuários não logados, validação mais flexível
-        // Verificar se é um pedido recente ou há sessão válida
-        if (!$this->isRecentOrderOrValidSession($partial_order)) {
-            return new \WP_Error('access_denied', __('Access denied to cancel this payment.', 'wc-invoice-payment'), array('status' => 403));
-        }
-
         return true;
-    }
-
-    /**
-     * Valida se a sessão atual corresponde ao pedido
-     */
-    private function validateOrderSession($order_id, $user_id) {
-        // Para usuários não logados, verificar se existe um cookie/sessão válida
-        // que associe o usuário atual com o pedido
-        
-        // Verificar se existe uma sessão WC válida
-        if (!WC()->session) {
-            return false;
-        }
-
-        // Verificar se o customer_id da sessão corresponde
-        $session_customer_id = WC()->session->get_customer_id();
-        if ($session_customer_id && $session_customer_id == $user_id) {
-            return true;
-        }
-
-        // Verificar se existe um cookie de ordem recente
-        $recent_orders = WC()->session->get('wc_recent_orders', array());
-        if (is_array($recent_orders) && in_array($order_id, $recent_orders)) {
-            return true;
-        }
-
-        // Para casos onde o usuário acabou de criar o pedido, permitir por um tempo limitado
-        // baseado em um cookie específico do plugin
-        $order_access_token = isset($_COOKIE['wc_invoice_payment_order_' . $order_id]) ? sanitize_text_field(wp_unslash($_COOKIE['wc_invoice_payment_order_' . $order_id])) : '';
-        if ($order_access_token) {
-            $expected_token = wp_hash($order_id . $user_id . 'wc_invoice_payment');
-            return hash_equals($expected_token, $order_access_token);
-        }
-
-        return false;
-    }
-
-    /**
-     * Verifica se é um pedido recente ou há uma sessão válida
-     */
-    private function isRecentOrderOrValidSession($order) {
-        // Verificar se o pedido é recente (últimas 24 horas)
-        $order_date = $order->get_date_created();
-        if ($order_date) {
-            $now = new \DateTime();
-            $order_datetime = $order_date;
-            $diff = $now->diff($order_datetime);
-            
-            // Se foi criado nas últimas 24 horas, permitir
-            if ($diff->days == 0) {
-                return true;
-            }
-        }
-
-        // Verificar se há uma sessão válida
-        return $this->validateOrderSession($order->get_id(), $order->get_customer_id());
     }
 
     /**
@@ -590,16 +520,34 @@ final class WcPaymentInvoiceEndpoint {
             return new \WP_Error('order_not_found', __('Order not found.', 'wc-invoice-payment'), array('status' => 404));
         }
 
-        $current_user_id = get_current_user_id();
-        if ($current_user_id > 0) {
-            if (current_user_can('manage_woocommerce') || $current_user_id == $parent->get_customer_id()) {
-                return true;
-            }
+        $order_key = isset($params['orderKey']) ? sanitize_text_field(wp_unslash($params['orderKey'])) : '';
+
+        if (!$this->userCanManageOrder($parent, $order_key)) {
             return new \WP_Error('insufficient_permission', __('Permission denied.', 'wc-invoice-payment'), array('status' => 403));
         }
 
-        if (!$this->isRecentOrderOrValidSession($parent)) {
-            return new \WP_Error('access_denied', __('Access denied.', 'wc-invoice-payment'), array('status' => 403));
+        return true;
+    }
+
+    /**
+     * Verifica permissão para retomar um pagamento parcial (GET com order key).
+     */
+    public function checkResumePartialPermission($request) {
+        $order_id = absint($request->get_param('id'));
+        if (!$order_id) {
+            return new \WP_Error('invalid_order', __('Invalid order.', 'wc-invoice-payment'), array('status' => 400));
+        }
+
+        $order = wc_get_order($order_id);
+        if (!$order) {
+            return new \WP_Error('order_not_found', __('Order not found.', 'wc-invoice-payment'), array('status' => 404));
+        }
+
+        $order_key = $request->get_param('key');
+        $order_key = null !== $order_key ? sanitize_text_field(wp_unslash((string) $order_key)) : '';
+
+        if (!$this->userCanManageOrder($order, $order_key)) {
+            return new \WP_Error('insufficient_permission', __('You do not have permission to resume this payment.', 'wc-invoice-payment'), array('status' => 403));
         }
 
         return true;
@@ -659,23 +607,6 @@ final class WcPaymentInvoiceEndpoint {
         return $this->redirectToCheckoutForRemaining($parent_id, $real_remaining);
     }
     
-    /**
-     * Define um cookie de acesso para validar sessões de usuários não logados
-     */
-    private function setOrderAccessCookie($order_id, $user_id) {
-        if (get_current_user_id() > 0) {
-            return; // Não precisa de cookie para usuários logados
-        }
-        
-        $token = wp_hash($order_id . $user_id . 'wc_invoice_payment');
-        $cookie_name = 'wc_invoice_payment_order_' . $order_id;
-        
-        // Cookie válido por 24 horas
-        $expire = time() + (24 * 60 * 60);
-        
-        setcookie($cookie_name, $token, $expire, COOKIEPATH, COOKIE_DOMAIN, is_ssl(), true);
-    }
-
     /**
      * GET /invoice_payments/resume_partial/{id}
      * Link de pagamento: cancela filho pendente, recalcula confirmed,
