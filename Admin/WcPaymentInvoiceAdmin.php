@@ -4772,18 +4772,19 @@ final class WcPaymentInvoiceAdmin
      * AJAX handler para aprovar orçamento do frontend
      */
     public function ajax_approve_quote_frontend(): void {
-        // Verificar nonce
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
-        if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'lkn_wcip_quote_action')) {
-            wp_send_json_error(__('Falha na verificação de segurança', 'wc-invoice-payment'));
-            return;
-        }
-
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with intval
-        $quote_id = intval($_POST['quote_id']);
+        // phpcs:ignore WordPress.Security.NonceVerification.Missing -- nonce verificado abaixo, amarrado ao quote_id
+        $quote_id = isset($_POST['quote_id']) ? intval($_POST['quote_id']) : 0;
 
         if (!$quote_id) {
             wp_send_json_error(__('ID do orçamento inválido', 'wc-invoice-payment'));
+            return;
+        }
+
+        // Verificar nonce amarrado ao orçamento
+        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
+        $nonce = isset($_POST['nonce']) ? sanitize_text_field(wp_unslash($_POST['nonce'])) : '';
+        if (!wp_verify_nonce($nonce, 'lkn_wcip_quote_action_' . $quote_id)) {
+            wp_send_json_error(__('Falha na verificação de segurança', 'wc-invoice-payment'));
             return;
         }
 
@@ -4797,6 +4798,14 @@ final class WcPaymentInvoiceAdmin
         // Verificar se é realmente um orçamento
         if ($quote_order->get_meta('lkn_is_quote') !== 'yes') {
             wp_send_json_error(__('Este pedido não é um orçamento.', 'wc-invoice-payment'));
+            return;
+        }
+
+        // Verificar se o usuário atual pode agir sobre este orçamento
+        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
+        $order_key = isset($_POST['order_key']) ? sanitize_text_field(wp_unslash($_POST['order_key'])) : '';
+        if (!$this->lkn_wcip_user_can_manage_quote($quote_order, $order_key)) {
+            wp_send_json_error(__('Você não tem permissão para gerenciar este orçamento.', 'wc-invoice-payment'));
             return;
         }
 
@@ -4862,18 +4871,19 @@ final class WcPaymentInvoiceAdmin
      * AJAX handler para cancelar orçamento do frontend
      */
     public function ajax_cancel_quote_frontend(): void {
-        // Verificar nonce
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
-        if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'lkn_wcip_quote_action')) {
-            wp_send_json_error(__('Falha na verificação de segurança', 'wc-invoice-payment'));
-            return;
-        }
-
-        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with intval
-        $quote_id = intval($_POST['quote_id']);
+        // phpcs:ignore WordPress.Security.NonceVerification.Missing -- nonce verificado abaixo, amarrado ao quote_id
+        $quote_id = isset($_POST['quote_id']) ? intval($_POST['quote_id']) : 0;
 
         if (!$quote_id) {
             wp_send_json_error(__('ID do orçamento inválido', 'wc-invoice-payment'));
+            return;
+        }
+
+        // Verificar nonce amarrado ao orçamento
+        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
+        $nonce = isset($_POST['nonce']) ? sanitize_text_field(wp_unslash($_POST['nonce'])) : '';
+        if (!wp_verify_nonce($nonce, 'lkn_wcip_quote_action_' . $quote_id)) {
+            wp_send_json_error(__('Falha na verificação de segurança', 'wc-invoice-payment'));
             return;
         }
 
@@ -4887,6 +4897,21 @@ final class WcPaymentInvoiceAdmin
         // Verificar se é realmente um orçamento
         if ($quote_order->get_meta('lkn_is_quote') !== 'yes') {
             wp_send_json_error(__('Este pedido não é um orçamento.', 'wc-invoice-payment'));
+            return;
+        }
+
+        // Verificar se o usuário atual pode agir sobre este orçamento
+        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- sanitized with sanitize_text_field+wp_unslash
+        $order_key = isset($_POST['order_key']) ? sanitize_text_field(wp_unslash($_POST['order_key'])) : '';
+        if (!$this->lkn_wcip_user_can_manage_quote($quote_order, $order_key)) {
+            wp_send_json_error(__('Você não tem permissão para gerenciar este orçamento.', 'wc-invoice-payment'));
+            return;
+        }
+
+        // Verificar se o status permite cancelamento
+        $current_status = $quote_order->get_status();
+        if (!in_array($current_status, ['quote-awaiting', 'wc-quote-request'])) {
+            wp_send_json_error(__('Este orçamento não pode ser cancelado no status atual.', 'wc-invoice-payment'));
             return;
         }
 
@@ -4917,6 +4942,29 @@ final class WcPaymentInvoiceAdmin
         } catch (Exception $e) {
             wp_send_json_error(__('Erro ao cancelar orçamento: ', 'wc-invoice-payment') . $e->getMessage());
         }
-    }   
+    }
+
+    /**
+     * Verifica se o usuário atual pode gerenciar o orçamento.
+     *
+     * Permitido para quem gerencia a loja, para o dono do orçamento e para quem
+     * apresenta a order key do orçamento (compradores visitantes).
+     */
+    private function lkn_wcip_user_can_manage_quote($quote_order, string $order_key = ''): bool {
+        if (current_user_can('manage_woocommerce')) {
+            return true;
+        }
+
+        $quote_customer_id = (int) $quote_order->get_customer_id();
+        if ($quote_customer_id > 0 && $quote_customer_id === get_current_user_id()) {
+            return true;
+        }
+
+        if ($order_key !== '' && hash_equals((string) $quote_order->get_order_key(), $order_key)) {
+            return true;
+        }
+
+        return false;
+    }
 }
 ?>

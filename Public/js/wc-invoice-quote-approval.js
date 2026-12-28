@@ -29,7 +29,8 @@
                 data: {
                     action: 'lkn_wcip_approve_quote_frontend',
                     nonce: wcInvoiceQuoteApproval.nonce,
-                    quote_id: quoteId
+                    quote_id: quoteId,
+                    order_key: wcInvoiceQuoteApproval.orderKey || ''
                 },
                 success: function(response) {
                     if (response.success) {
@@ -76,7 +77,8 @@
                 data: {
                     action: 'lkn_wcip_cancel_quote_frontend',
                     nonce: wcInvoiceQuoteApproval.nonce,
-                    quote_id: quoteId
+                    quote_id: quoteId,
+                    order_key: wcInvoiceQuoteApproval.orderKey || ''
                 },
                 success: function(response) {
                     if (response.success) {

@@ -264,6 +264,15 @@ msgstr "Adicione uma nova fatura utilizando nosso conveniente gerador de faturas
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
+"<em>12/28/2026</em>\n"
+"* Fix: Quote approve/cancel now require the quote to belong to the current user (or a valid order key for guests), bind the nonce to the quote ID, and validate the quote status before cancelling."
+msgstr ""
+"`<em>28/12/2026</em>`  \n"
+"* Correção: Aprovar/cancelar orçamento agora exige que o orçamento pertença ao usuário atual (ou order key válida para visitantes), amarra o nonce ao ID do orçamento e valida o status antes de cancelar."
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
 "<em>12/14/2026</em>\n"
 "* Fix: Restricts admin quote actions to users with manage_woocommerce, validates that the order is a quote in an allowed status and uses a dedicated nonce."
 msgstr ""

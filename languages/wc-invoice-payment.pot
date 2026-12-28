@@ -2,15 +2,15 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Link Invoice Payment for WooCommerce 2.14.1\n"
+"Project-Id-Version: Link Invoice Payment for WooCommerce 2.14.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/invoice-payment-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-20T12:08:04+00:00\n"
-"PO-Revision-Date: 2026-10-20 09:10-0300\n"
+"POT-Creation-Date: 2026-12-28T12:34:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wc-invoice-payment\n"
 
@@ -151,10 +151,10 @@ msgstr ""
 
 #: Admin/LknWcipListTable.php:1415
 #: Admin/WcPaymentInvoiceAdmin.php:509
-#: Admin/WcPaymentInvoiceAdmin.php:1000
-#: Admin/WcPaymentInvoiceAdmin.php:1839
-#: Admin/WcPaymentInvoiceAdmin.php:2529
-#: Admin/WcPaymentInvoiceAdmin.php:4377
+#: Admin/WcPaymentInvoiceAdmin.php:1001
+#: Admin/WcPaymentInvoiceAdmin.php:1841
+#: Admin/WcPaymentInvoiceAdmin.php:2531
+#: Admin/WcPaymentInvoiceAdmin.php:4347
 #: Includes/templates/partialTablesAdmin.php:38
 #: Includes/templates/partialTablesAdmin.php:71
 #: Includes/WcPaymentInvoicePartial.php:1257
@@ -164,15 +164,15 @@ msgid "Status"
 msgstr ""
 
 #: Admin/LknWcipListTable.php:1416
-#: Admin/WcPaymentInvoiceAdmin.php:1218
+#: Admin/WcPaymentInvoiceAdmin.php:1219
 #: Includes/WcPaymentInvoiceQuote.php:289
 msgid "Quote"
 msgstr ""
 
 #: Admin/LknWcipListTable.php:1435
-#: Admin/WcPaymentInvoiceAdmin.php:1193
-#: Admin/WcPaymentInvoiceAdmin.php:2135
-#: Admin/WcPaymentInvoiceAdmin.php:4571
+#: Admin/WcPaymentInvoiceAdmin.php:1194
+#: Admin/WcPaymentInvoiceAdmin.php:2137
+#: Admin/WcPaymentInvoiceAdmin.php:4541
 msgid "Delete"
 msgstr ""
 
@@ -186,20 +186,20 @@ msgstr ""
 
 #: Admin/LknWcipListTable.php:1484
 #: Admin/WcPaymentInvoiceAdmin.php:188
-#: Admin/WcPaymentInvoiceAdmin.php:1201
-#: Admin/WcPaymentInvoiceAdmin.php:2079
+#: Admin/WcPaymentInvoiceAdmin.php:1202
+#: Admin/WcPaymentInvoiceAdmin.php:2081
 msgid "Download invoice"
 msgstr ""
 
 #: Admin/LknWcipListTable.php:1511
-#: Admin/WcPaymentInvoiceAdmin.php:2415
-#: Admin/WcPaymentInvoiceAdmin.php:2416
+#: Admin/WcPaymentInvoiceAdmin.php:2417
+#: Admin/WcPaymentInvoiceAdmin.php:2418
 msgid "Add quote"
 msgstr ""
 
 #: Admin/LknWcipListTable.php:1521
-#: Admin/WcPaymentInvoiceAdmin.php:2373
-#: Admin/WcPaymentInvoiceAdmin.php:2374
+#: Admin/WcPaymentInvoiceAdmin.php:2375
+#: Admin/WcPaymentInvoiceAdmin.php:2376
 msgid "Add invoice"
 msgstr ""
 
@@ -210,14 +210,14 @@ msgid "Add subscription"
 msgstr ""
 
 #: Admin/LknWcipListTable.php:1567
-#: Admin/WcPaymentInvoiceAdmin.php:2749
+#: Admin/WcPaymentInvoiceAdmin.php:2751
 #: Includes/WcPaymentInvoiceSubscription.php:77
 #: Includes/WcPaymentInvoiceSubscription.php:89
 msgid "Subscription"
 msgstr ""
 
 #: Admin/LknWcipListTable.php:1573
-#: Admin/WcPaymentInvoiceAdmin.php:1472
+#: Admin/WcPaymentInvoiceAdmin.php:1473
 #: Includes/templates/partialTablesClient.php:6
 #: Includes/WcPaymentInvoiceDonation.php:230
 #: Includes/WcPaymentInvoiceDonation.php:251
@@ -241,13 +241,13 @@ msgstr ""
 
 #: Admin/LknWcipListTable.php:1625
 #: Admin/WcPaymentInvoiceAdmin.php:198
-#: Admin/WcPaymentInvoiceAdmin.php:4593
-#: Includes/templates/comlogo2/main.php:57
-#: Includes/templates/comlogo2/main.php:85
-#: Includes/templates/linknacional/main.php:60
-#: Includes/templates/linknacional/main.php:133
-#: Includes/templates/saturno/main.php:54
-#: Includes/templates/saturno/main.php:118
+#: Admin/WcPaymentInvoiceAdmin.php:4563
+#: Includes/templates/comlogo2/main.php:62
+#: Includes/templates/comlogo2/main.php:90
+#: Includes/templates/linknacional/main.php:65
+#: Includes/templates/linknacional/main.php:138
+#: Includes/templates/saturno/main.php:59
+#: Includes/templates/saturno/main.php:123
 #: Includes/WcPaymentInvoiceLoaderRest.php:121
 #: Includes/WcPaymentInvoicePartial.php:1179
 #: Includes/WcPaymentInvoicePartial.php:1255
@@ -259,13 +259,13 @@ msgstr ""
 #: Admin/LknWcipListTable.php:1626
 #: Admin/WcPaymentInvoiceAdmin.php:190
 #: Admin/WcPaymentInvoiceAdmin.php:787
-#: Admin/WcPaymentInvoiceAdmin.php:1357
-#: Admin/WcPaymentInvoiceAdmin.php:1381
-#: Admin/WcPaymentInvoiceAdmin.php:2198
-#: Admin/WcPaymentInvoiceAdmin.php:2222
-#: Admin/WcPaymentInvoiceAdmin.php:2836
-#: Admin/WcPaymentInvoiceAdmin.php:4676
-#: Admin/WcPaymentInvoiceAdmin.php:4700
+#: Admin/WcPaymentInvoiceAdmin.php:1358
+#: Admin/WcPaymentInvoiceAdmin.php:1382
+#: Admin/WcPaymentInvoiceAdmin.php:2200
+#: Admin/WcPaymentInvoiceAdmin.php:2224
+#: Admin/WcPaymentInvoiceAdmin.php:2838
+#: Admin/WcPaymentInvoiceAdmin.php:4646
+#: Admin/WcPaymentInvoiceAdmin.php:4670
 #: Includes/WcPaymentInvoicePartial.php:1181
 #: Includes/WcPaymentInvoicePartial.php:1511
 #: Includes/WcPaymentInvoicePartial.php:1626
@@ -278,13 +278,13 @@ msgid "Payment status"
 msgstr ""
 
 #: Admin/LknWcipListTable.php:1628
-#: Includes/templates/comlogo2/main.php:159
-#: Includes/templates/linknacional/main.php:180
+#: Includes/templates/comlogo2/main.php:164
+#: Includes/templates/linknacional/main.php:185
 #: Includes/templates/partialTablesAdmin.php:39
 #: Includes/templates/partialTablesAdmin.php:84
-#: Includes/templates/saturno/main.php:174
-#: Includes/WcPaymentInvoiceQuote.php:978
-#: Includes/WcPaymentInvoiceQuote.php:1099
+#: Includes/templates/saturno/main.php:179
+#: Includes/WcPaymentInvoiceQuote.php:985
+#: Includes/WcPaymentInvoiceQuote.php:1107
 msgid "Total"
 msgstr ""
 
@@ -298,10 +298,10 @@ msgstr ""
 
 #: Admin/LknWcipListTable.php:1631
 #: Admin/WcPaymentInvoiceAdmin.php:700
-#: Admin/WcPaymentInvoiceAdmin.php:1237
-#: Admin/WcPaymentInvoiceAdmin.php:2066
-#: Admin/WcPaymentInvoiceAdmin.php:2732
-#: Admin/WcPaymentInvoiceAdmin.php:4605
+#: Admin/WcPaymentInvoiceAdmin.php:1238
+#: Admin/WcPaymentInvoiceAdmin.php:2068
+#: Admin/WcPaymentInvoiceAdmin.php:2734
+#: Admin/WcPaymentInvoiceAdmin.php:4575
 #: Includes/WcPaymentInvoicePartial.php:1548
 #: Includes/WcPaymentInvoicePartial.php:1663
 msgid "Due date"
@@ -334,14 +334,14 @@ msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:191
 #: Admin/WcPaymentInvoiceAdmin.php:796
-#: Admin/WcPaymentInvoiceAdmin.php:1367
-#: Admin/WcPaymentInvoiceAdmin.php:1392
-#: Admin/WcPaymentInvoiceAdmin.php:1444
-#: Admin/WcPaymentInvoiceAdmin.php:2208
-#: Admin/WcPaymentInvoiceAdmin.php:2232
-#: Admin/WcPaymentInvoiceAdmin.php:2845
-#: Admin/WcPaymentInvoiceAdmin.php:4686
-#: Admin/WcPaymentInvoiceAdmin.php:4711
+#: Admin/WcPaymentInvoiceAdmin.php:1368
+#: Admin/WcPaymentInvoiceAdmin.php:1393
+#: Admin/WcPaymentInvoiceAdmin.php:1445
+#: Admin/WcPaymentInvoiceAdmin.php:2210
+#: Admin/WcPaymentInvoiceAdmin.php:2234
+#: Admin/WcPaymentInvoiceAdmin.php:2847
+#: Admin/WcPaymentInvoiceAdmin.php:4656
+#: Admin/WcPaymentInvoiceAdmin.php:4681
 #: Includes/WcPaymentInvoicePartial.php:1182
 #: Includes/WcPaymentInvoicePartial.php:1630
 msgid "Amount"
@@ -356,34 +356,34 @@ msgid "Are you sure you want to delete the quote?"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:194
-#: Admin/WcPaymentInvoiceAdmin.php:862
 #: Admin/WcPaymentInvoiceAdmin.php:863
-#: Admin/WcPaymentInvoiceAdmin.php:1688
-#: Admin/WcPaymentInvoiceAdmin.php:1689
-#: Admin/WcPaymentInvoiceAdmin.php:4226
-#: Admin/WcPaymentInvoiceAdmin.php:4227
+#: Admin/WcPaymentInvoiceAdmin.php:864
+#: Admin/WcPaymentInvoiceAdmin.php:1690
+#: Admin/WcPaymentInvoiceAdmin.php:1691
+#: Admin/WcPaymentInvoiceAdmin.php:4196
+#: Admin/WcPaymentInvoiceAdmin.php:4197
 #: Includes/WcPaymentInvoiceQuote.php:515
 msgid "Are you sure you want to approve this quote?"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:195
-#: Admin/WcPaymentInvoiceAdmin.php:864
-#: Admin/WcPaymentInvoiceAdmin.php:1690
-#: Admin/WcPaymentInvoiceAdmin.php:4228
+#: Admin/WcPaymentInvoiceAdmin.php:865
+#: Admin/WcPaymentInvoiceAdmin.php:1692
+#: Admin/WcPaymentInvoiceAdmin.php:4198
 msgid "Are you sure you want to create an invoice for this quote?"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:196
-#: Admin/WcPaymentInvoiceAdmin.php:865
-#: Admin/WcPaymentInvoiceAdmin.php:1691
-#: Admin/WcPaymentInvoiceAdmin.php:4229
+#: Admin/WcPaymentInvoiceAdmin.php:866
+#: Admin/WcPaymentInvoiceAdmin.php:1693
+#: Admin/WcPaymentInvoiceAdmin.php:4199
 msgid "Are you sure you want to send the quote to the customer's email?"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:197
-#: Admin/WcPaymentInvoiceAdmin.php:867
-#: Admin/WcPaymentInvoiceAdmin.php:1693
-#: Admin/WcPaymentInvoiceAdmin.php:4231
+#: Admin/WcPaymentInvoiceAdmin.php:868
+#: Admin/WcPaymentInvoiceAdmin.php:1695
+#: Admin/WcPaymentInvoiceAdmin.php:4201
 msgid "Creating Invoice..."
 msgstr ""
 
@@ -461,18 +461,18 @@ msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:342
 #: Admin/WcPaymentInvoiceAdmin.php:354
-#: Includes/WcPaymentInvoiceQuote.php:774
-#: Includes/WcPaymentInvoiceQuote.php:815
+#: Includes/WcPaymentInvoiceQuote.php:780
+#: Includes/WcPaymentInvoiceQuote.php:821
 msgid "Quotes"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:499
-#: Admin/WcPaymentInvoiceAdmin.php:4370
+#: Admin/WcPaymentInvoiceAdmin.php:4340
 msgid "Quote details"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:502
-#: Admin/WcPaymentInvoiceAdmin.php:2522
+#: Admin/WcPaymentInvoiceAdmin.php:2524
 msgid "Payer Data"
 msgstr ""
 
@@ -505,34 +505,34 @@ msgid "Orçamento Vencido"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:539
-#: Admin/WcPaymentInvoiceAdmin.php:1015
-#: Admin/WcPaymentInvoiceAdmin.php:1854
-#: Admin/WcPaymentInvoiceAdmin.php:2559
-#: Admin/WcPaymentInvoiceAdmin.php:4395
+#: Admin/WcPaymentInvoiceAdmin.php:1016
+#: Admin/WcPaymentInvoiceAdmin.php:1856
+#: Admin/WcPaymentInvoiceAdmin.php:2561
+#: Admin/WcPaymentInvoiceAdmin.php:4365
 msgid "Default payment method"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:543
-#: Admin/WcPaymentInvoiceAdmin.php:1019
-#: Admin/WcPaymentInvoiceAdmin.php:1858
-#: Admin/WcPaymentInvoiceAdmin.php:2563
-#: Admin/WcPaymentInvoiceAdmin.php:4399
+#: Admin/WcPaymentInvoiceAdmin.php:1020
+#: Admin/WcPaymentInvoiceAdmin.php:1860
+#: Admin/WcPaymentInvoiceAdmin.php:2565
+#: Admin/WcPaymentInvoiceAdmin.php:4369
 msgid "To automate charges, choose a compatible payment method (e.g., Cielo Pro Plugin). If multiple payments are selected, the charge will not be automatic."
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:554
-#: Admin/WcPaymentInvoiceAdmin.php:1030
-#: Admin/WcPaymentInvoiceAdmin.php:1869
-#: Admin/WcPaymentInvoiceAdmin.php:2574
-#: Admin/WcPaymentInvoiceAdmin.php:4410
+#: Admin/WcPaymentInvoiceAdmin.php:1031
+#: Admin/WcPaymentInvoiceAdmin.php:1871
+#: Admin/WcPaymentInvoiceAdmin.php:2576
+#: Admin/WcPaymentInvoiceAdmin.php:4380
 msgid "Multiple payment option"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:564
-#: Admin/WcPaymentInvoiceAdmin.php:1044
-#: Admin/WcPaymentInvoiceAdmin.php:1883
-#: Admin/WcPaymentInvoiceAdmin.php:2584
-#: Admin/WcPaymentInvoiceAdmin.php:4424
+#: Admin/WcPaymentInvoiceAdmin.php:1045
+#: Admin/WcPaymentInvoiceAdmin.php:1885
+#: Admin/WcPaymentInvoiceAdmin.php:2586
+#: Admin/WcPaymentInvoiceAdmin.php:4394
 msgid "Currency"
 msgstr ""
 
@@ -541,10 +541,10 @@ msgid "Quote PDF template"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:590
-#: Admin/WcPaymentInvoiceAdmin.php:1073
-#: Admin/WcPaymentInvoiceAdmin.php:1912
-#: Admin/WcPaymentInvoiceAdmin.php:2610
-#: Admin/WcPaymentInvoiceAdmin.php:4453
+#: Admin/WcPaymentInvoiceAdmin.php:1074
+#: Admin/WcPaymentInvoiceAdmin.php:1914
+#: Admin/WcPaymentInvoiceAdmin.php:2612
+#: Admin/WcPaymentInvoiceAdmin.php:4423
 #: Includes/WcPaymentInvoicePartial.php:1463
 msgid "Default template"
 msgstr ""
@@ -554,89 +554,89 @@ msgid "Quote PDF language"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:607
-#: Admin/WcPaymentInvoiceAdmin.php:1090
-#: Admin/WcPaymentInvoiceAdmin.php:1929
-#: Admin/WcPaymentInvoiceAdmin.php:2627
-#: Admin/WcPaymentInvoiceAdmin.php:4470
+#: Admin/WcPaymentInvoiceAdmin.php:1091
+#: Admin/WcPaymentInvoiceAdmin.php:1931
+#: Admin/WcPaymentInvoiceAdmin.php:2629
+#: Admin/WcPaymentInvoiceAdmin.php:4440
 msgid "To add other languages, install the language in your WordPress."
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:633
-#: Admin/WcPaymentInvoiceAdmin.php:1118
-#: Admin/WcPaymentInvoiceAdmin.php:1955
-#: Admin/WcPaymentInvoiceAdmin.php:2653
-#: Admin/WcPaymentInvoiceAdmin.php:4498
+#: Admin/WcPaymentInvoiceAdmin.php:1119
+#: Admin/WcPaymentInvoiceAdmin.php:1957
+#: Admin/WcPaymentInvoiceAdmin.php:2655
+#: Admin/WcPaymentInvoiceAdmin.php:4468
 msgid "Full name"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:644
-#: Admin/WcPaymentInvoiceAdmin.php:1130
-#: Admin/WcPaymentInvoiceAdmin.php:1967
-#: Admin/WcPaymentInvoiceAdmin.php:2664
-#: Admin/WcPaymentInvoiceAdmin.php:4510
+#: Admin/WcPaymentInvoiceAdmin.php:1131
+#: Admin/WcPaymentInvoiceAdmin.php:1969
+#: Admin/WcPaymentInvoiceAdmin.php:2666
+#: Admin/WcPaymentInvoiceAdmin.php:4480
 #: Includes/WcPaymentInvoicePartial.php:1258
 #: Includes/WcPaymentInvoicePartial.php:1297
 msgid "Customer"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:648
-#: Admin/WcPaymentInvoiceAdmin.php:1134
-#: Admin/WcPaymentInvoiceAdmin.php:1971
-#: Admin/WcPaymentInvoiceAdmin.php:2668
-#: Admin/WcPaymentInvoiceAdmin.php:4514
+#: Admin/WcPaymentInvoiceAdmin.php:1135
+#: Admin/WcPaymentInvoiceAdmin.php:1973
+#: Admin/WcPaymentInvoiceAdmin.php:2670
+#: Admin/WcPaymentInvoiceAdmin.php:4484
 msgid "Select a user to generate subscriptions. Guests cannot process automatic charges."
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:652
-#: Admin/WcPaymentInvoiceAdmin.php:1138
-#: Admin/WcPaymentInvoiceAdmin.php:1975
-#: Admin/WcPaymentInvoiceAdmin.php:2672
-#: Admin/WcPaymentInvoiceAdmin.php:4518
+#: Admin/WcPaymentInvoiceAdmin.php:1139
+#: Admin/WcPaymentInvoiceAdmin.php:1977
+#: Admin/WcPaymentInvoiceAdmin.php:2674
+#: Admin/WcPaymentInvoiceAdmin.php:4488
 msgid "Create user"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:659
-#: Admin/WcPaymentInvoiceAdmin.php:1146
-#: Admin/WcPaymentInvoiceAdmin.php:1983
-#: Admin/WcPaymentInvoiceAdmin.php:2679
-#: Admin/WcPaymentInvoiceAdmin.php:4526
+#: Admin/WcPaymentInvoiceAdmin.php:1147
+#: Admin/WcPaymentInvoiceAdmin.php:1985
+#: Admin/WcPaymentInvoiceAdmin.php:2681
+#: Admin/WcPaymentInvoiceAdmin.php:4496
 msgid "Email"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:669
-#: Admin/WcPaymentInvoiceAdmin.php:1158
-#: Admin/WcPaymentInvoiceAdmin.php:1995
-#: Admin/WcPaymentInvoiceAdmin.php:2689
-#: Admin/WcPaymentInvoiceAdmin.php:4538
+#: Admin/WcPaymentInvoiceAdmin.php:1159
+#: Admin/WcPaymentInvoiceAdmin.php:1997
+#: Admin/WcPaymentInvoiceAdmin.php:2691
+#: Admin/WcPaymentInvoiceAdmin.php:4508
 #: Includes/WcPaymentInvoicePartial.php:1519
 msgid "Country"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:684
-#: Admin/WcPaymentInvoiceAdmin.php:1174
-#: Admin/WcPaymentInvoiceAdmin.php:2011
-#: Admin/WcPaymentInvoiceAdmin.php:2704
-#: Admin/WcPaymentInvoiceAdmin.php:4554
+#: Admin/WcPaymentInvoiceAdmin.php:1175
+#: Admin/WcPaymentInvoiceAdmin.php:2013
+#: Admin/WcPaymentInvoiceAdmin.php:2706
+#: Admin/WcPaymentInvoiceAdmin.php:4524
 #: Includes/WcPaymentInvoicePartial.php:1505
 msgid "Extra data"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:695
-#: Admin/WcPaymentInvoiceAdmin.php:4566
+#: Admin/WcPaymentInvoiceAdmin.php:4536
 msgid "Quote actions"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:713
-#: Admin/WcPaymentInvoiceAdmin.php:2028
-#: Admin/WcPaymentInvoiceAdmin.php:2762
+#: Admin/WcPaymentInvoiceAdmin.php:2030
+#: Admin/WcPaymentInvoiceAdmin.php:2764
 #: Includes/WcPaymentInvoiceSubscription.php:115
 #: Includes/WcPaymentInvoiceSubscription.php:219
 msgid "Subscription Interval"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:723
-#: Admin/WcPaymentInvoiceAdmin.php:2040
-#: Admin/WcPaymentInvoiceAdmin.php:2772
+#: Admin/WcPaymentInvoiceAdmin.php:2042
+#: Admin/WcPaymentInvoiceAdmin.php:2774
 #: Includes/WcPaymentInvoiceDonation.php:1162
 #: Includes/WcPaymentInvoiceSettings.php:630
 #: Includes/WcPaymentInvoiceSubscription.php:134
@@ -645,8 +645,8 @@ msgid "Days"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:726
-#: Admin/WcPaymentInvoiceAdmin.php:2041
-#: Admin/WcPaymentInvoiceAdmin.php:2775
+#: Admin/WcPaymentInvoiceAdmin.php:2043
+#: Admin/WcPaymentInvoiceAdmin.php:2777
 #: Includes/WcPaymentInvoiceSettings.php:631
 #: Includes/WcPaymentInvoiceSubscription.php:135
 #: Includes/WcPaymentInvoiceSubscription.php:234
@@ -654,8 +654,8 @@ msgid "Weeks"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:731
-#: Admin/WcPaymentInvoiceAdmin.php:2042
-#: Admin/WcPaymentInvoiceAdmin.php:2780
+#: Admin/WcPaymentInvoiceAdmin.php:2044
+#: Admin/WcPaymentInvoiceAdmin.php:2782
 #: Includes/WcPaymentInvoiceSettings.php:632
 #: Includes/WcPaymentInvoiceSubscription.php:136
 #: Includes/WcPaymentInvoiceSubscription.php:235
@@ -663,740 +663,740 @@ msgid "Months"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:734
-#: Admin/WcPaymentInvoiceAdmin.php:2043
-#: Admin/WcPaymentInvoiceAdmin.php:2783
+#: Admin/WcPaymentInvoiceAdmin.php:2045
+#: Admin/WcPaymentInvoiceAdmin.php:2785
 #: Includes/WcPaymentInvoiceSubscription.php:137
 #: Includes/WcPaymentInvoiceSubscription.php:236
 msgid "Years"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:745
-#: Admin/WcPaymentInvoiceAdmin.php:2794
+#: Admin/WcPaymentInvoiceAdmin.php:2796
 msgid "Limit number of invoices"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:753
-#: Admin/WcPaymentInvoiceAdmin.php:2802
+#: Admin/WcPaymentInvoiceAdmin.php:2804
 #: Includes/WcPaymentInvoiceSubscription.php:154
 #: Includes/WcPaymentInvoiceSubscription.php:248
 msgid "Subscription limit"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:766
-#: Admin/WcPaymentInvoiceAdmin.php:2815
+#: Admin/WcPaymentInvoiceAdmin.php:2817
 #: Includes/WcPaymentInvoiceSubscription.php:156
 #: Includes/WcPaymentInvoiceSubscription.php:257
 msgid "Set a limit for the number of invoices that will be generated for the subscription, by default,  there is no limit."
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:775
-#: Admin/WcPaymentInvoiceAdmin.php:2824
+#: Admin/WcPaymentInvoiceAdmin.php:2826
 msgid "Save"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:780
-#: Admin/WcPaymentInvoiceAdmin.php:1343
-#: Admin/WcPaymentInvoiceAdmin.php:2184
-#: Admin/WcPaymentInvoiceAdmin.php:2829
-#: Admin/WcPaymentInvoiceAdmin.php:4647
-#: Includes/templates/comlogo2/main.php:148
-#: Includes/templates/linknacional/main.php:169
-#: Includes/templates/saturno/main.php:163
+#: Admin/WcPaymentInvoiceAdmin.php:1344
+#: Admin/WcPaymentInvoiceAdmin.php:2186
+#: Admin/WcPaymentInvoiceAdmin.php:2831
+#: Admin/WcPaymentInvoiceAdmin.php:4617
+#: Includes/templates/comlogo2/main.php:153
+#: Includes/templates/linknacional/main.php:174
+#: Includes/templates/saturno/main.php:168
 #: Includes/WcPaymentInvoicePartial.php:1555
 msgid "Price"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:818
-#: Admin/WcPaymentInvoiceAdmin.php:1459
-#: Admin/WcPaymentInvoiceAdmin.php:2867
-#: Admin/WcPaymentInvoiceAdmin.php:4752
+#: Admin/WcPaymentInvoiceAdmin.php:1460
+#: Admin/WcPaymentInvoiceAdmin.php:2869
+#: Admin/WcPaymentInvoiceAdmin.php:4722
 msgid "Add line"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:824
-#: Admin/WcPaymentInvoiceAdmin.php:1581
-#: Admin/WcPaymentInvoiceAdmin.php:2265
-#: Admin/WcPaymentInvoiceAdmin.php:2873
-#: Admin/WcPaymentInvoiceAdmin.php:4760
+#: Admin/WcPaymentInvoiceAdmin.php:1582
+#: Admin/WcPaymentInvoiceAdmin.php:2267
+#: Admin/WcPaymentInvoiceAdmin.php:2875
+#: Admin/WcPaymentInvoiceAdmin.php:4730
 #: Includes/WcPaymentInvoicePartial.php:1580
 msgid "Footer notes"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:830
-#: Admin/WcPaymentInvoiceAdmin.php:1587
-#: Admin/WcPaymentInvoiceAdmin.php:2271
-#: Admin/WcPaymentInvoiceAdmin.php:2879
-#: Admin/WcPaymentInvoiceAdmin.php:4766
+#: Admin/WcPaymentInvoiceAdmin.php:1588
+#: Admin/WcPaymentInvoiceAdmin.php:2273
+#: Admin/WcPaymentInvoiceAdmin.php:2881
+#: Admin/WcPaymentInvoiceAdmin.php:4736
 msgid "Details in HTML"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:866
-#: Admin/WcPaymentInvoiceAdmin.php:1692
-#: Admin/WcPaymentInvoiceAdmin.php:4230
+#: Admin/WcPaymentInvoiceAdmin.php:867
+#: Admin/WcPaymentInvoiceAdmin.php:1694
+#: Admin/WcPaymentInvoiceAdmin.php:4200
 msgid "Approving..."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:868
-#: Admin/WcPaymentInvoiceAdmin.php:1694
-#: Admin/WcPaymentInvoiceAdmin.php:4232
+#: Admin/WcPaymentInvoiceAdmin.php:869
+#: Admin/WcPaymentInvoiceAdmin.php:1696
+#: Admin/WcPaymentInvoiceAdmin.php:4202
 #: Includes/WcPaymentInvoicePartial.php:1590
 msgid "Create Invoice"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:869
-#: Admin/WcPaymentInvoiceAdmin.php:1695
-#: Admin/WcPaymentInvoiceAdmin.php:4233
+#: Admin/WcPaymentInvoiceAdmin.php:870
+#: Admin/WcPaymentInvoiceAdmin.php:1697
+#: Admin/WcPaymentInvoiceAdmin.php:4203
 msgid "Sending..."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:870
-#: Admin/WcPaymentInvoiceAdmin.php:1696
-#: Admin/WcPaymentInvoiceAdmin.php:4234
+#: Admin/WcPaymentInvoiceAdmin.php:871
+#: Admin/WcPaymentInvoiceAdmin.php:1698
+#: Admin/WcPaymentInvoiceAdmin.php:4204
 msgid "Error"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:871
-#: Admin/WcPaymentInvoiceAdmin.php:1697
-#: Admin/WcPaymentInvoiceAdmin.php:4235
+#: Admin/WcPaymentInvoiceAdmin.php:872
+#: Admin/WcPaymentInvoiceAdmin.php:1699
+#: Admin/WcPaymentInvoiceAdmin.php:4205
 msgid "Server communication error"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:976
-#: Admin/WcPaymentInvoiceAdmin.php:2385
-#: Admin/WcPaymentInvoiceAdmin.php:2386
+#: Admin/WcPaymentInvoiceAdmin.php:977
+#: Admin/WcPaymentInvoiceAdmin.php:2387
+#: Admin/WcPaymentInvoiceAdmin.php:2388
 msgid "Edit invoice"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:993
-#: Admin/WcPaymentInvoiceAdmin.php:2519
+#: Admin/WcPaymentInvoiceAdmin.php:994
+#: Admin/WcPaymentInvoiceAdmin.php:2521
 #: Includes/WcPaymentInvoicePartial.php:1443
 msgid "Invoice details"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1064
-#: Admin/WcPaymentInvoiceAdmin.php:1903
-#: Admin/WcPaymentInvoiceAdmin.php:2602
-#: Admin/WcPaymentInvoiceAdmin.php:4444
+#: Admin/WcPaymentInvoiceAdmin.php:1065
+#: Admin/WcPaymentInvoiceAdmin.php:1905
+#: Admin/WcPaymentInvoiceAdmin.php:2604
+#: Admin/WcPaymentInvoiceAdmin.php:4414
 msgid "Invoice PDF template"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1086
-#: Admin/WcPaymentInvoiceAdmin.php:1925
-#: Admin/WcPaymentInvoiceAdmin.php:2623
-#: Admin/WcPaymentInvoiceAdmin.php:4466
+#: Admin/WcPaymentInvoiceAdmin.php:1087
+#: Admin/WcPaymentInvoiceAdmin.php:1927
+#: Admin/WcPaymentInvoiceAdmin.php:2625
+#: Admin/WcPaymentInvoiceAdmin.php:4436
 #: Includes/WcPaymentInvoicePartial.php:1480
 msgid "Invoice PDF language"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1187
-#: Admin/WcPaymentInvoiceAdmin.php:2715
+#: Admin/WcPaymentInvoiceAdmin.php:1188
+#: Admin/WcPaymentInvoiceAdmin.php:2717
 #: Includes/WcPaymentInvoicePartial.php:1538
 msgid "Invoice actions"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1208
+#: Admin/WcPaymentInvoiceAdmin.php:1209
 msgid "Invoice payment link"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1229
-#: Admin/WcPaymentInvoiceAdmin.php:2723
+#: Admin/WcPaymentInvoiceAdmin.php:1230
+#: Admin/WcPaymentInvoiceAdmin.php:2725
 #: Includes/WcPaymentInvoicePartial.php:1543
 msgid "Select an action..."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1232
-#: Admin/WcPaymentInvoiceAdmin.php:2726
+#: Admin/WcPaymentInvoiceAdmin.php:1233
+#: Admin/WcPaymentInvoiceAdmin.php:2728
 #: Includes/WcPaymentInvoicePartial.php:1544
 msgid "Send invoice to customer"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1252
-#: Admin/WcPaymentInvoiceAdmin.php:2108
+#: Admin/WcPaymentInvoiceAdmin.php:1253
+#: Admin/WcPaymentInvoiceAdmin.php:2110
 msgid "Share with"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1273
+#: Admin/WcPaymentInvoiceAdmin.php:1274
 msgid "Or copy link"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1296
+#: Admin/WcPaymentInvoiceAdmin.php:1297
 msgid "Share payment link"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1298
-#: Admin/WcPaymentInvoiceAdmin.php:2137
-#: Admin/WcPaymentInvoiceAdmin.php:4572
+#: Admin/WcPaymentInvoiceAdmin.php:1299
+#: Admin/WcPaymentInvoiceAdmin.php:2139
+#: Admin/WcPaymentInvoiceAdmin.php:4542
 msgid "Update"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1309
+#: Admin/WcPaymentInvoiceAdmin.php:1310
 msgid "Assinatura"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1440
+#: Admin/WcPaymentInvoiceAdmin.php:1441
 msgid "Shipping"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1479
+#: Admin/WcPaymentInvoiceAdmin.php:1480
 msgid "Partial payment for order"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1490
+#: Admin/WcPaymentInvoiceAdmin.php:1491
 msgid "Invoice for order"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1500
+#: Admin/WcPaymentInvoiceAdmin.php:1501
 msgid "Amount (base):"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1505
+#: Admin/WcPaymentInvoiceAdmin.php:1506
 msgid "Taxes/fees:"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1511
+#: Admin/WcPaymentInvoiceAdmin.php:1512
 #: Includes/templates/partialTablesClient.php:41
 msgid "Amount paid:"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1529
+#: Admin/WcPaymentInvoiceAdmin.php:1530
 msgid "Order Notes"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1535
+#: Admin/WcPaymentInvoiceAdmin.php:1536
 msgid "System"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1564
+#: Admin/WcPaymentInvoiceAdmin.php:1565
 msgid "Custom Fields"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1571
+#: Admin/WcPaymentInvoiceAdmin.php:1572
 msgid "Copy"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1806
-#: Admin/WcPaymentInvoiceAdmin.php:2397
-#: Admin/WcPaymentInvoiceAdmin.php:2398
+#: Admin/WcPaymentInvoiceAdmin.php:1808
+#: Admin/WcPaymentInvoiceAdmin.php:2399
+#: Admin/WcPaymentInvoiceAdmin.php:2400
 msgid "Edit subscription"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1822
+#: Admin/WcPaymentInvoiceAdmin.php:1824
 msgid "Subscription details"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1827
+#: Admin/WcPaymentInvoiceAdmin.php:1829
 msgid "Subscription Active"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:1830
+#: Admin/WcPaymentInvoiceAdmin.php:1832
 msgid "Complete status keeps the subscription active."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2023
+#: Admin/WcPaymentInvoiceAdmin.php:2025
 msgid "Subscription settings"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2059
+#: Admin/WcPaymentInvoiceAdmin.php:2061
 msgid "Subscription actions"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2095
+#: Admin/WcPaymentInvoiceAdmin.php:2097
 msgid "Cancel subscription"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2145
+#: Admin/WcPaymentInvoiceAdmin.php:2147
 msgid "Generated invoices"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2427
-#: Admin/WcPaymentInvoiceAdmin.php:2428
-#: Admin/WcPaymentInvoiceAdmin.php:4353
+#: Admin/WcPaymentInvoiceAdmin.php:2429
+#: Admin/WcPaymentInvoiceAdmin.php:2430
+#: Admin/WcPaymentInvoiceAdmin.php:4323
 msgid "Edit quote"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2535
+#: Admin/WcPaymentInvoiceAdmin.php:2537
 msgctxt "Order status"
 msgid "Pending payment"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2538
+#: Admin/WcPaymentInvoiceAdmin.php:2540
 msgctxt "Order status"
 msgid "Processing"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2541
+#: Admin/WcPaymentInvoiceAdmin.php:2543
 msgctxt "Order status"
 msgid "On hold"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2544
+#: Admin/WcPaymentInvoiceAdmin.php:2546
 msgctxt "Order status"
 msgid "Completed"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2547
+#: Admin/WcPaymentInvoiceAdmin.php:2549
 msgctxt "Order status"
 msgid "Cancelled"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2550
+#: Admin/WcPaymentInvoiceAdmin.php:2552
 msgctxt "Order status"
 msgid "Refunded"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2553
+#: Admin/WcPaymentInvoiceAdmin.php:2555
 msgctxt "Order status"
 msgid "Failed"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:2754
+#: Admin/WcPaymentInvoiceAdmin.php:2756
 msgid "Feature available for registered user."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3080
-#: Admin/WcPaymentInvoiceAdmin.php:3253
-#: Admin/WcPaymentInvoiceAdmin.php:3489
-#: Admin/WcPaymentInvoiceAdmin.php:4028
-#: Admin/WcPaymentInvoiceAdmin.php:4177
+#: Admin/WcPaymentInvoiceAdmin.php:3082
+#: Admin/WcPaymentInvoiceAdmin.php:3255
+#: Admin/WcPaymentInvoiceAdmin.php:3491
+#: Admin/WcPaymentInvoiceAdmin.php:3997
+#: Admin/WcPaymentInvoiceAdmin.php:4146
 msgid "Order details manually sent to customer."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3084
+#: Admin/WcPaymentInvoiceAdmin.php:3086
 msgid "Subscription successfully saved"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3090
-#: Admin/WcPaymentInvoiceAdmin.php:3257
-#: Admin/WcPaymentInvoiceAdmin.php:3493
-#: Admin/WcPaymentInvoiceAdmin.php:4181
+#: Admin/WcPaymentInvoiceAdmin.php:3092
+#: Admin/WcPaymentInvoiceAdmin.php:3259
+#: Admin/WcPaymentInvoiceAdmin.php:3495
+#: Admin/WcPaymentInvoiceAdmin.php:4150
 msgid "Invoice successfully saved"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3098
-#: Admin/WcPaymentInvoiceAdmin.php:3260
-#: Admin/WcPaymentInvoiceAdmin.php:3281
-#: Admin/WcPaymentInvoiceAdmin.php:3496
-#: Admin/WcPaymentInvoiceAdmin.php:3542
-#: Admin/WcPaymentInvoiceAdmin.php:4184
-#: Admin/WcPaymentInvoiceAdmin.php:4205
+#: Admin/WcPaymentInvoiceAdmin.php:3100
+#: Admin/WcPaymentInvoiceAdmin.php:3262
+#: Admin/WcPaymentInvoiceAdmin.php:3283
+#: Admin/WcPaymentInvoiceAdmin.php:3498
+#: Admin/WcPaymentInvoiceAdmin.php:3544
+#: Admin/WcPaymentInvoiceAdmin.php:4153
+#: Admin/WcPaymentInvoiceAdmin.php:4174
 msgid "Error on invoice generation"
 msgstr ""
 
 #. translators: %1$d: interval number, %2$s: interval type (days/weeks/months), %3$s: next invoice date
-#: Admin/WcPaymentInvoiceAdmin.php:3451
+#: Admin/WcPaymentInvoiceAdmin.php:3453
 #, php-format
 msgid "Subscription interval updated to: %1$d %2$s(s). Next invoice scheduled for: %3$s"
 msgstr ""
 
 #. translators: %1$d: interval number, %2$s: interval type (days/weeks/months), %3$s: next invoice date
-#: Admin/WcPaymentInvoiceAdmin.php:3459
+#: Admin/WcPaymentInvoiceAdmin.php:3461
 #, php-format
 msgid "Subscription interval updated to: %1$d %2$s(s). Next invoice will be scheduled when the order is paid: %3$s"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3557
-#: Admin/WcPaymentInvoiceAdmin.php:3600
-#: Admin/WcPaymentInvoiceAdmin.php:3635
-#: Admin/WcPaymentInvoiceAdmin.php:3681
-#: Admin/WcPaymentInvoiceAdmin.php:3730
+#: Admin/WcPaymentInvoiceAdmin.php:3559
+#: Admin/WcPaymentInvoiceAdmin.php:3603
 #: Includes/WcPaymentInvoicePartial.php:2079
 msgid "Security check failed"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3565
+#: Admin/WcPaymentInvoiceAdmin.php:3567
 msgid "Invalid product ID"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3572
+#: Admin/WcPaymentInvoiceAdmin.php:3574
 msgid "Product not found"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3608
-#: Admin/WcPaymentInvoiceAdmin.php:3643
-#: Admin/WcPaymentInvoiceAdmin.php:3689
-#: Admin/WcPaymentInvoiceAdmin.php:3738
+#: Admin/WcPaymentInvoiceAdmin.php:3610
 msgid "Invalid quote ID"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3615
-#: Admin/WcPaymentInvoiceAdmin.php:3650
-#: Admin/WcPaymentInvoiceAdmin.php:3696
-#: Admin/WcPaymentInvoiceAdmin.php:3745
+#: Admin/WcPaymentInvoiceAdmin.php:3616
 msgid "Quote not found"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3620
-msgid "Quote approved - awaiting customer confirmation"
-msgstr ""
-
 #: Admin/WcPaymentInvoiceAdmin.php:3621
-#: Admin/WcPaymentInvoiceAdmin.php:3656
-msgid "Quote approved by admin"
-msgstr ""
-
-#: Admin/WcPaymentInvoiceAdmin.php:3625
-#: Admin/WcPaymentInvoiceAdmin.php:3666
-msgid "Quote approved successfully"
-msgstr ""
-
-#: Admin/WcPaymentInvoiceAdmin.php:3655
-msgid "Orçamento aprovado pelo administrador."
-msgstr ""
-
-#: Admin/WcPaymentInvoiceAdmin.php:3712
-msgid "Invoice created successfully"
-msgstr ""
-
-#: Admin/WcPaymentInvoiceAdmin.php:3716
-msgid "Failed to create invoice: "
+msgid "This is not a quote"
 msgstr ""
 
 #: Admin/WcPaymentInvoiceAdmin.php:3626
 msgid "This quote cannot be changed in its current status"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3751
-msgid "This is not a quote"
+#: Admin/WcPaymentInvoiceAdmin.php:3646
+msgid "Quote approved - awaiting customer confirmation"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3758
+#: Admin/WcPaymentInvoiceAdmin.php:3647
+#: Admin/WcPaymentInvoiceAdmin.php:3665
+msgid "Quote approved by admin"
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:3651
+#: Admin/WcPaymentInvoiceAdmin.php:3675
+msgid "Quote approved successfully"
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:3664
+msgid "Orçamento aprovado pelo administrador."
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:3704
+msgid "Invoice created successfully"
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:3708
+msgid "Failed to create invoice: "
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:3727
 msgid "Customer email not found"
 msgstr ""
 
 #. translators: %s: quote number
-#: Admin/WcPaymentInvoiceAdmin.php:3777
+#: Admin/WcPaymentInvoiceAdmin.php:3746
 #, php-format
 msgid "Orçamento #%s - Link para aprovação"
 msgstr ""
 
 #. translators: %s: quote number
-#: Admin/WcPaymentInvoiceAdmin.php:3816
+#: Admin/WcPaymentInvoiceAdmin.php:3785
 #, php-format
 msgid "Orçamento #%s"
 msgstr ""
 
 #. translators: %s: customer name
-#: Admin/WcPaymentInvoiceAdmin.php:3822
+#: Admin/WcPaymentInvoiceAdmin.php:3791
 #, php-format
 msgid "Olá %s!"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3825
+#: Admin/WcPaymentInvoiceAdmin.php:3794
 #: Includes/WcPaymentInvoiceQuote.php:519
 msgid "Quote Details"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3827
+#: Admin/WcPaymentInvoiceAdmin.php:3796
 msgid "Número:"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3828
+#: Admin/WcPaymentInvoiceAdmin.php:3797
 msgid "Data de criação:"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3831
+#: Admin/WcPaymentInvoiceAdmin.php:3800
 msgid "Válido até:"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3835
+#: Admin/WcPaymentInvoiceAdmin.php:3804
 msgid "Valor total:"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3840
+#: Admin/WcPaymentInvoiceAdmin.php:3809
 msgid "Seu orçamento está pronto para aprovação!"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3842
+#: Admin/WcPaymentInvoiceAdmin.php:3811
 msgid "Visualizar Orçamento"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3847
+#: Admin/WcPaymentInvoiceAdmin.php:3816
 msgid "Como proceder:"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3848
+#: Admin/WcPaymentInvoiceAdmin.php:3817
 msgid "Clique no botão acima para acessar a página do orçamento"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3849
+#: Admin/WcPaymentInvoiceAdmin.php:3818
 msgid "Revise todos os detalhes e itens incluídos"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3850
+#: Admin/WcPaymentInvoiceAdmin.php:3819
 msgid "Clique em \"Aprovar\" se estiver de acordo com os termos"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3851
+#: Admin/WcPaymentInvoiceAdmin.php:3820
 msgid "Após a aprovação, você receberá instruções para pagamento"
 msgstr ""
 
 #. translators: %s: customer email
-#: Admin/WcPaymentInvoiceAdmin.php:3867
+#: Admin/WcPaymentInvoiceAdmin.php:3836
 #, php-format
 msgid "Email do orçamento enviado para o cliente (%s) com template HTML melhorado"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3870
+#: Admin/WcPaymentInvoiceAdmin.php:3839
 msgid "Email enviado com sucesso!"
 msgstr ""
 
 #. translators: %s: customer email
-#: Admin/WcPaymentInvoiceAdmin.php:3872
+#: Admin/WcPaymentInvoiceAdmin.php:3841
 #, php-format
 msgid "O orçamento foi enviado para %s com um template profissional"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:3876
+#: Admin/WcPaymentInvoiceAdmin.php:3845
 msgid "Falha ao enviar o email. Verifique as configurações de email do WordPress."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4031
+#: Admin/WcPaymentInvoiceAdmin.php:4000
 msgid "Quote successfully saved"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4039
+#: Admin/WcPaymentInvoiceAdmin.php:4008
 msgid "Error on quote generation"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4258
+#: Admin/WcPaymentInvoiceAdmin.php:4228
 #: Includes/WcPaymentInvoiceQuote.php:355
 #: Includes/WcPaymentInvoiceQuote.php:407
-#: Includes/WcPaymentInvoiceQuote.php:898
+#: Includes/WcPaymentInvoiceQuote.php:904
 msgid "Quote Draft"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4259
+#: Admin/WcPaymentInvoiceAdmin.php:4229
 #: Includes/WcPaymentInvoiceQuote.php:362
 #: Includes/WcPaymentInvoiceQuote.php:408
 msgid "Quote Pending"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4260
+#: Admin/WcPaymentInvoiceAdmin.php:4230
 #: Includes/WcPaymentInvoiceQuote.php:376
 #: Includes/WcPaymentInvoiceQuote.php:410
 msgid "Quote Customer Request"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4261
+#: Admin/WcPaymentInvoiceAdmin.php:4231
 #: Includes/WcPaymentInvoiceQuote.php:369
 #: Includes/WcPaymentInvoiceQuote.php:409
-#: Includes/WcPaymentInvoiceQuote.php:902
+#: Includes/WcPaymentInvoiceQuote.php:908
 msgid "Quote Awaiting Approval"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4262
+#: Admin/WcPaymentInvoiceAdmin.php:4232
 #: Includes/WcPaymentInvoiceQuote.php:383
 #: Includes/WcPaymentInvoiceQuote.php:411
-#: Includes/WcPaymentInvoiceQuote.php:904
+#: Includes/WcPaymentInvoiceQuote.php:910
 msgid "Quote Approved"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4263
+#: Admin/WcPaymentInvoiceAdmin.php:4233
 #: Includes/WcPaymentInvoiceQuote.php:390
 #: Includes/WcPaymentInvoiceQuote.php:412
-#: Includes/WcPaymentInvoiceQuote.php:906
+#: Includes/WcPaymentInvoiceQuote.php:912
 msgid "Quote Cancelled"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4264
+#: Admin/WcPaymentInvoiceAdmin.php:4234
 #: Includes/WcPaymentInvoiceQuote.php:397
 #: Includes/WcPaymentInvoiceQuote.php:413
-#: Includes/WcPaymentInvoiceQuote.php:908
+#: Includes/WcPaymentInvoiceQuote.php:914
 msgid "Quote Expired"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4582
+#: Admin/WcPaymentInvoiceAdmin.php:4552
 msgid "Download PDF"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4586
+#: Admin/WcPaymentInvoiceAdmin.php:4556
 msgid "Quote link"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4621
+#: Admin/WcPaymentInvoiceAdmin.php:4591
 msgid "Send Customer Approval"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4626
+#: Admin/WcPaymentInvoiceAdmin.php:4596
 msgid "Generate Invoice"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4631
+#: Admin/WcPaymentInvoiceAdmin.php:4601
 msgid "Send"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4636
+#: Admin/WcPaymentInvoiceAdmin.php:4606
 msgid "Approval"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4656
+#: Admin/WcPaymentInvoiceAdmin.php:4626
 msgid "Quote locked for editing. To edit, update the quote status to Pending."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4808
-#: Admin/WcPaymentInvoiceAdmin.php:4898
-msgid "Falha na verificação de segurança"
-msgstr ""
-
-#: Admin/WcPaymentInvoiceAdmin.php:4816
-#: Admin/WcPaymentInvoiceAdmin.php:4906
+#: Admin/WcPaymentInvoiceAdmin.php:4779
+#: Admin/WcPaymentInvoiceAdmin.php:4878
 msgid "ID do orçamento inválido"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4823
-#: Admin/WcPaymentInvoiceAdmin.php:4913
+#: Admin/WcPaymentInvoiceAdmin.php:4787
+#: Admin/WcPaymentInvoiceAdmin.php:4886
+msgid "Falha na verificação de segurança"
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:4794
+#: Admin/WcPaymentInvoiceAdmin.php:4893
 msgid "Orçamento não encontrado"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4829
-#: Admin/WcPaymentInvoiceAdmin.php:4919
+#: Admin/WcPaymentInvoiceAdmin.php:4800
+#: Admin/WcPaymentInvoiceAdmin.php:4899
 msgid "Este pedido não é um orçamento."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4836
+#: Admin/WcPaymentInvoiceAdmin.php:4808
+#: Admin/WcPaymentInvoiceAdmin.php:4907
+msgid "Você não tem permissão para gerenciar este orçamento."
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:4815
 msgid "Este orçamento não pode ser aprovado no status atual."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4842
+#: Admin/WcPaymentInvoiceAdmin.php:4821
 msgid "Orçamento aprovado pelo cliente."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4850
+#: Admin/WcPaymentInvoiceAdmin.php:4829
 msgid "Orçamento aprovado pelo cliente "
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4854
-#: Admin/WcPaymentInvoiceAdmin.php:4937
+#: Admin/WcPaymentInvoiceAdmin.php:4833
+#: Admin/WcPaymentInvoiceAdmin.php:4932
 msgid " na data: "
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4873
-#: Admin/WcPaymentInvoiceAdmin.php:4882
+#: Admin/WcPaymentInvoiceAdmin.php:4852
+#: Admin/WcPaymentInvoiceAdmin.php:4861
 msgid "Orçamento aprovado com sucesso!"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4887
+#: Admin/WcPaymentInvoiceAdmin.php:4866
 msgid "Erro ao aprovar orçamento: "
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4925
+#: Admin/WcPaymentInvoiceAdmin.php:4914
+msgid "Este orçamento não pode ser cancelado no status atual."
+msgstr ""
+
+#: Admin/WcPaymentInvoiceAdmin.php:4920
 msgid "Orçamento cancelado pelo cliente."
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4933
+#: Admin/WcPaymentInvoiceAdmin.php:4928
 msgid "Orçamento cancelado pelo cliente "
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4943
+#: Admin/WcPaymentInvoiceAdmin.php:4938
 msgid "Orçamento cancelado com sucesso!"
 msgstr ""
 
-#: Admin/WcPaymentInvoiceAdmin.php:4948
+#: Admin/WcPaymentInvoiceAdmin.php:4943
 msgid "Erro ao cancelar orçamento: "
 msgstr ""
 
-#: Includes/templates/comlogo2/main.php:88
-#: Includes/templates/linknacional/main.php:141
+#: Includes/templates/comlogo2/main.php:93
+#: Includes/templates/linknacional/main.php:146
 #: Includes/templates/partialTablesAdmin.php:37
 #: Includes/templates/partialTablesAdmin.php:70
-#: Includes/templates/saturno/main.php:126
+#: Includes/templates/saturno/main.php:131
 #: Includes/WcPaymentInvoicePartial.php:1259
 #: Includes/WcPaymentInvoicePartial.php:1300
 msgid "Date"
 msgstr ""
 
-#: Includes/templates/comlogo2/main.php:96
-#: Includes/templates/linknacional/main.php:151
-#: Includes/templates/saturno/main.php:136
+#: Includes/templates/comlogo2/main.php:101
+#: Includes/templates/linknacional/main.php:156
+#: Includes/templates/saturno/main.php:141
 msgid "Invoice due date"
 msgstr ""
 
-#: Includes/templates/comlogo2/main.php:125
-#: Includes/templates/linknacional/main.php:115
-#: Includes/templates/saturno/main.php:96
+#: Includes/templates/comlogo2/main.php:130
+#: Includes/templates/linknacional/main.php:120
+#: Includes/templates/saturno/main.php:101
 msgid "Bill To"
 msgstr ""
 
-#: Includes/templates/comlogo2/main.php:146
-#: Includes/templates/linknacional/main.php:167
-#: Includes/templates/saturno/main.php:161
+#: Includes/templates/comlogo2/main.php:151
+#: Includes/templates/linknacional/main.php:172
+#: Includes/templates/saturno/main.php:166
 msgid "Description"
 msgstr ""
 
-#: Includes/templates/comlogo2/main.php:191
-#: Includes/templates/linknacional/main.php:212
-#: Includes/templates/saturno/main.php:208
+#: Includes/templates/comlogo2/main.php:196
+#: Includes/templates/linknacional/main.php:217
+#: Includes/templates/saturno/main.php:213
 msgid "Invoice By Link Nacional"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:3
+#: Includes/templates/dokanSettings.php:4
 #: Includes/WcPaymentInvoiceDonation.php:351
 msgid "Donation type"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:3
+#: Includes/templates/dokanSettings.php:4
 #: Includes/WcPaymentInvoiceDonation.php:358
 msgid "Select the donation type."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:5
+#: Includes/templates/dokanSettings.php:6
 #: Includes/WcPaymentInvoiceDonation.php:353
 msgid "Fixed Amount (Donate item with fixed value item)"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:6
+#: Includes/templates/dokanSettings.php:7
 #: Includes/WcPaymentInvoiceDonation.php:354
 msgid "Variable Amount (Receive monetary donations)"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:7
+#: Includes/templates/dokanSettings.php:8
 #: Includes/WcPaymentInvoiceDonation.php:355
 msgid "Free (Donate an item)"
 msgstr ""
 
 #. translators: %s: currency symbol
-#: Includes/templates/dokanSettings.php:13
+#: Includes/templates/dokanSettings.php:14
 #: Includes/WcPaymentInvoiceDonation.php:368
 #, php-format
 msgid "Donation amount (%s)"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:15
+#: Includes/templates/dokanSettings.php:16
 #: Includes/WcPaymentInvoiceDonation.php:372
 msgid "Set the fixed donation amount."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:19
+#: Includes/templates/dokanSettings.php:20
 #: Includes/WcPaymentInvoiceDonation.php:385
 msgid "Preset button values"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:19
+#: Includes/templates/dokanSettings.php:20
 #: Includes/WcPaymentInvoiceDonation.php:386
 msgid "Enter the preset button values separated by comma. E.g.: 10, 20, 25"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:24
+#: Includes/templates/dokanSettings.php:25
 #: Includes/WcPaymentInvoiceDonation.php:397
 msgid "Hide custom amount field"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:24
+#: Includes/templates/dokanSettings.php:25
 #: Includes/WcPaymentInvoiceDonation.php:398
 msgid "Check this option to hide the custom amount field and show only the preset buttons."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:28
+#: Includes/templates/dokanSettings.php:29
 #: Includes/WcPaymentInvoiceDonation.php:409
 msgid "Text"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:28
+#: Includes/templates/dokanSettings.php:29
 #: Includes/WcPaymentInvoiceDonation.php:411
 msgid "Text to be displayed for free donation."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:29
+#: Includes/templates/dokanSettings.php:30
 #: Includes/WcPaymentInvoiceDonation.php:43
 #: Includes/WcPaymentInvoiceDonation.php:405
 #: Includes/WcPaymentInvoiceDonation.php:410
@@ -1404,83 +1404,83 @@ msgstr ""
 msgid "Free"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:34
+#: Includes/templates/dokanSettings.php:35
 #: Includes/WcPaymentInvoiceDonation.php:419
 msgid "Donation Goal Settings"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:39
+#: Includes/templates/dokanSettings.php:40
 #: Includes/WcPaymentInvoiceDonation.php:425
 msgid "Enable donation goal"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:40
+#: Includes/templates/dokanSettings.php:41
 #: Includes/WcPaymentInvoiceDonation.php:426
 msgid "Enable a donation goal for this product. When reached, donations will no longer be accepted."
 msgstr ""
 
 #. translators: %s: currency symbol
-#: Includes/templates/dokanSettings.php:47
+#: Includes/templates/dokanSettings.php:48
 #: Includes/WcPaymentInvoiceDonation.php:438
 #, php-format
 msgid "Goal amount (%s)"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:49
+#: Includes/templates/dokanSettings.php:50
 #: Includes/WcPaymentInvoiceDonation.php:442
 msgid "Set the donation goal amount. When this amount is reached with completed orders, no more donations will be accepted."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:56
+#: Includes/templates/dokanSettings.php:57
 #: Includes/WcPaymentInvoiceDonation.php:457
 msgid "Show progress bar"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:57
+#: Includes/templates/dokanSettings.php:58
 #: Includes/WcPaymentInvoiceDonation.php:458
 msgid "Display the donation progress bar on the product page."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:64
+#: Includes/templates/dokanSettings.php:65
 #: Includes/WcPaymentInvoiceDonation.php:465
 msgid "Donation Deadline Settings"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:69
+#: Includes/templates/dokanSettings.php:70
 #: Includes/WcPaymentInvoiceDonation.php:471
 msgid "Enable donation deadline"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:70
+#: Includes/templates/dokanSettings.php:71
 #: Includes/WcPaymentInvoiceDonation.php:472
 msgid "Set a deadline for donations. After this date, no more donations will be accepted."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:81
+#: Includes/templates/dokanSettings.php:82
 #: Includes/WcPaymentInvoiceDonation.php:484
 msgid "Deadline date and time"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:81
+#: Includes/templates/dokanSettings.php:82
 msgid "Set the deadline date and time for donations."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:94
+#: Includes/templates/dokanSettings.php:95
 #: Includes/WcPaymentInvoiceDonation.php:502
 msgid "Show countdown timer"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:95
+#: Includes/templates/dokanSettings.php:96
 #: Includes/WcPaymentInvoiceDonation.php:503
 msgid "Display a countdown timer on the product page showing time remaining until deadline."
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:100
+#: Includes/templates/dokanSettings.php:101
 #: Includes/WcPaymentInvoiceDonation.php:516
 msgid "Deadline expired message"
 msgstr ""
 
-#: Includes/templates/dokanSettings.php:100
+#: Includes/templates/dokanSettings.php:101
 #: Includes/WcPaymentInvoiceDonation.php:517
 msgid "Message to display when the donation deadline has passed."
 msgstr ""
@@ -1572,11 +1572,11 @@ msgstr ""
 msgid "#%d Partial"
 msgstr ""
 
-#: Includes/templates/saturno/main.php:145
+#: Includes/templates/saturno/main.php:150
 msgid "Payment method"
 msgstr ""
 
-#: Includes/templates/saturno/main.php:199
+#: Includes/templates/saturno/main.php:204
 msgid "Payment details"
 msgstr ""
 
@@ -2375,8 +2375,8 @@ msgstr ""
 
 #: Includes/WcPaymentInvoicePartial.php:1591
 #: Includes/WcPaymentInvoicePartial.php:2598
-#: Includes/WcPaymentInvoiceQuote.php:1028
-#: Includes/WcPaymentInvoiceQuote.php:1149
+#: Includes/WcPaymentInvoiceQuote.php:1035
+#: Includes/WcPaymentInvoiceQuote.php:1157
 msgid "Cancelar"
 msgstr ""
 
@@ -2620,8 +2620,8 @@ msgid "Pagar restante"
 msgstr ""
 
 #: Includes/WcPaymentInvoicePartial.php:4197
-#: Includes/WcPaymentInvoiceQuote.php:932
-#: Includes/WcPaymentInvoiceQuote.php:1056
+#: Includes/WcPaymentInvoiceQuote.php:939
+#: Includes/WcPaymentInvoiceQuote.php:1064
 msgid "Processando..."
 msgstr ""
 
@@ -2716,138 +2716,142 @@ msgstr ""
 msgid "Approve"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:543
-msgid "Invalid security action."
-msgstr ""
-
-#: Includes/WcPaymentInvoiceQuote.php:548
+#: Includes/WcPaymentInvoiceQuote.php:542
 msgid "Quote ID not provided."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:556
+#: Includes/WcPaymentInvoiceQuote.php:550
+msgid "Invalid security action."
+msgstr ""
+
+#: Includes/WcPaymentInvoiceQuote.php:557
 msgid "Quote not found."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:561
+#: Includes/WcPaymentInvoiceQuote.php:562
 msgid "This order is not a quote."
 msgstr ""
 
 #: Includes/WcPaymentInvoiceQuote.php:567
+msgid "You do not have permission to manage this quote."
+msgstr ""
+
+#: Includes/WcPaymentInvoiceQuote.php:573
 msgid "This quote cannot be approved in its current status."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:571
+#: Includes/WcPaymentInvoiceQuote.php:577
 msgid "Quote approved by customer."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:579
+#: Includes/WcPaymentInvoiceQuote.php:585
 msgid "Quote approved by customer "
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:583
+#: Includes/WcPaymentInvoiceQuote.php:589
 msgid " on date: "
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:702
+#: Includes/WcPaymentInvoiceQuote.php:708
 msgid "Quote approved successfully!"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:899
+#: Includes/WcPaymentInvoiceQuote.php:905
 msgid "Your quote is being prepared."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:900
+#: Includes/WcPaymentInvoiceQuote.php:906
 msgid "Quote Received"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:901
+#: Includes/WcPaymentInvoiceQuote.php:907
 msgid "Your quote has been received and is being analyzed."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:903
+#: Includes/WcPaymentInvoiceQuote.php:909
 msgid "Your quote is ready and awaits your approval."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:905
+#: Includes/WcPaymentInvoiceQuote.php:911
 msgid "Your quote has been successfully approved."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:907
+#: Includes/WcPaymentInvoiceQuote.php:913
 msgid "Your quote has been cancelled."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:909
+#: Includes/WcPaymentInvoiceQuote.php:915
 msgid "Your quote has expired."
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:930
-#: Includes/WcPaymentInvoiceQuote.php:1054
+#: Includes/WcPaymentInvoiceQuote.php:937
+#: Includes/WcPaymentInvoiceQuote.php:1062
 msgid "Tem certeza que deseja aprovar este orçamento?"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:931
-#: Includes/WcPaymentInvoiceQuote.php:1055
+#: Includes/WcPaymentInvoiceQuote.php:938
+#: Includes/WcPaymentInvoiceQuote.php:1063
 msgid "Tem certeza que deseja cancelar este orçamento?"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:943
-#: Includes/WcPaymentInvoiceQuote.php:1064
+#: Includes/WcPaymentInvoiceQuote.php:950
+#: Includes/WcPaymentInvoiceQuote.php:1072
 msgid "Detalhes do Orçamento"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:946
-#: Includes/WcPaymentInvoiceQuote.php:1067
+#: Includes/WcPaymentInvoiceQuote.php:953
+#: Includes/WcPaymentInvoiceQuote.php:1075
 msgid "Orçamento #"
 msgstr ""
 
 #. translators: %s: creation date
-#: Includes/WcPaymentInvoiceQuote.php:950
-#: Includes/WcPaymentInvoiceQuote.php:1071
+#: Includes/WcPaymentInvoiceQuote.php:957
+#: Includes/WcPaymentInvoiceQuote.php:1079
 #, php-format
 msgid "Criado em %s"
 msgstr ""
 
 #. translators: %s: order status
-#: Includes/WcPaymentInvoiceQuote.php:957
-#: Includes/WcPaymentInvoiceQuote.php:1078
+#: Includes/WcPaymentInvoiceQuote.php:964
+#: Includes/WcPaymentInvoiceQuote.php:1086
 #, php-format
 msgid "Status: %s"
 msgstr ""
 
 #. translators: %s: expiration date
-#: Includes/WcPaymentInvoiceQuote.php:967
-#: Includes/WcPaymentInvoiceQuote.php:1088
+#: Includes/WcPaymentInvoiceQuote.php:974
+#: Includes/WcPaymentInvoiceQuote.php:1096
 #, php-format
 msgid "Válido até %s"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:977
-#: Includes/WcPaymentInvoiceQuote.php:1098
+#: Includes/WcPaymentInvoiceQuote.php:984
+#: Includes/WcPaymentInvoiceQuote.php:1106
 msgid "Produto"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:1002
-#: Includes/WcPaymentInvoiceQuote.php:1123
+#: Includes/WcPaymentInvoiceQuote.php:1009
+#: Includes/WcPaymentInvoiceQuote.php:1131
 msgid "Entrega:"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:1009
-#: Includes/WcPaymentInvoiceQuote.php:1130
+#: Includes/WcPaymentInvoiceQuote.php:1016
+#: Includes/WcPaymentInvoiceQuote.php:1138
 msgid "Impostos:"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:1015
-#: Includes/WcPaymentInvoiceQuote.php:1136
+#: Includes/WcPaymentInvoiceQuote.php:1022
+#: Includes/WcPaymentInvoiceQuote.php:1144
 msgid "Total:"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:1022
-#: Includes/WcPaymentInvoiceQuote.php:1143
+#: Includes/WcPaymentInvoiceQuote.php:1029
+#: Includes/WcPaymentInvoiceQuote.php:1151
 msgid "Ações:"
 msgstr ""
 
-#: Includes/WcPaymentInvoiceQuote.php:1025
-#: Includes/WcPaymentInvoiceQuote.php:1146
+#: Includes/WcPaymentInvoiceQuote.php:1032
+#: Includes/WcPaymentInvoiceQuote.php:1154
 msgid "Aprovar"
 msgstr ""
 
