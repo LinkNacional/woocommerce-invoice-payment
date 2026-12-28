@@ -105,7 +105,6 @@ final class WcPaymentInvoiceLoaderRest {
         $options = new Options();
         $options->set('isRemoteEnabled', true);
         $options->set('isHtml5ParserEnabled', true);
-        $options->set('isPhpEnabled', true);
         $options->set('debugKeepTemp', true);
         $options->set('tempDir', sys_get_temp_dir());
         $options->set('chroot', realpath(__DIR__));
