@@ -424,7 +424,7 @@ final class WcPaymentInvoicePartial
             if ($parent && $parent->get_meta('_wc_lkn_pay_remaining_pending') !== 'yes') {
                 return $order->get_checkout_order_received_url();
             }
-            return rest_url('invoice_payments/resume_partial/' . $parent_id);
+            return add_query_arg('key', $parent->get_order_key(), rest_url('invoice_payments/resume_partial/' . $parent_id));
         }
         return $order->get_checkout_payment_url();
     }
@@ -642,6 +642,7 @@ final class WcPaymentInvoicePartial
         wp_enqueue_script( 'wcInvoicePaymentPartialScript', WC_PAYMENT_INVOICE_ROOT_URL . 'Public/js/wc-invoice-payment-partial-table.js', array( 'jquery', 'wp-api' ), WC_PAYMENT_INVOICE_VERSION, false );
         wp_localize_script('wcInvoicePaymentPartialScript', 'lknWcipPartialTableVariables', array(
             'orderId' => $parentOrder->get_id(),
+            'orderKey' => $parentOrder->get_order_key(),
             'totalToPay' => $restante,
             /* translators: %s: amount to pay */
             'confirmPayment' => __('Are you sure you want to pay %s?', 'wc-invoice-payment'),
@@ -832,7 +833,7 @@ final class WcPaymentInvoicePartial
             }
         } else {
             // Pai: link de pagamento via REST
-            $payment_url = rest_url('invoice_payments/resume_partial/' . $order_id);
+            $payment_url = add_query_arg('key', $order->get_order_key(), rest_url('invoice_payments/resume_partial/' . $order_id));
 
             // Status global configurado como "completo"
             $global_complete_status = get_option('lkn_wcip_partial_complete_status', 'wc-processing');
@@ -2591,11 +2592,11 @@ final class WcPaymentInvoicePartial
                 $step .= '<div style="display:flex;gap:6px">';
                 // Botão: replace_pending_partial (filho pendente) ou create_partial_payment (demais casos)
                 if ($pending_child_id && $resume_url !== $pay_rest_url) {
-                    $step .= '<button class="lkn-wcip-replace-pending-btn" type="button" style="padding:6px 12px;font-size:12px;font-weight:600;background:#007cba;color:#fff;border:none;border-radius:3px;cursor:pointer" data-order-id="' . $resume_target_id . '" data-pending-child-id="' . $pending_child_id . '" data-nonce="' . $nonce . '" data-rest-url="' . $resume_url . '">' . esc_html__('Continuar', 'wc-invoice-payment') . '</button>';
+                    $step .= '<button class="lkn-wcip-replace-pending-btn" type="button" style="padding:6px 12px;font-size:12px;font-weight:600;background:#007cba;color:#fff;border:none;border-radius:3px;cursor:pointer" data-order-id="' . $resume_target_id . '" data-order-key="' . esc_attr($po->get_order_key()) . '" data-pending-child-id="' . $pending_child_id . '" data-nonce="' . $nonce . '" data-rest-url="' . $resume_url . '">' . esc_html__('Continuar', 'wc-invoice-payment') . '</button>';
                 } elseif (!$is_order_pay) {
-                    $step .= '<button class="lkn-wcip-resume-btn" type="button" style="padding:6px 12px;font-size:12px;font-weight:600;background:#007cba;color:#fff;border:none;border-radius:3px;cursor:pointer" data-order-id="' . $resume_target_id . '" data-amount="' . $resume_amount . '" data-nonce="' . $nonce . '" data-rest-url="' . $resume_url . '">' . esc_html__('Continuar', 'wc-invoice-payment') . '</button>';
+                    $step .= '<button class="lkn-wcip-resume-btn" type="button" style="padding:6px 12px;font-size:12px;font-weight:600;background:#007cba;color:#fff;border:none;border-radius:3px;cursor:pointer" data-order-id="' . $resume_target_id . '" data-order-key="' . esc_attr($po->get_order_key()) . '" data-amount="' . $resume_amount . '" data-nonce="' . $nonce . '" data-rest-url="' . $resume_url . '">' . esc_html__('Continuar', 'wc-invoice-payment') . '</button>';
                 }
-                $step .= '<button class="lkn-wcip-cancel-pending-btn" type="button" style="padding:6px 12px;font-size:12px;background:#fff;color:#d63638;border:1px solid #d63638;border-radius:3px;cursor:pointer" data-order-id="' . $pid . '" data-rest-url="' . $rest_url . '" data-nonce="' . $nonce . '">' . esc_html__('Cancelar', 'wc-invoice-payment') . '</button>';
+                $step .= '<button class="lkn-wcip-cancel-pending-btn" type="button" style="padding:6px 12px;font-size:12px;background:#fff;color:#d63638;border:1px solid #d63638;border-radius:3px;cursor:pointer" data-order-id="' . $pid . '" data-order-key="' . esc_attr($po->get_order_key()) . '" data-rest-url="' . $rest_url . '" data-nonce="' . $nonce . '">' . esc_html__('Cancelar', 'wc-invoice-payment') . '</button>';
                 $step .= '</div></div>';
             }
         } elseif ($pay_remaining > 0) {
@@ -3724,7 +3725,7 @@ final class WcPaymentInvoicePartial
         }
 
         if ($should_show_continue) {
-            $url = rest_url('invoice_payments/resume_partial/' . $order_id);
+            $url = add_query_arg('key', $target->get_order_key(), rest_url('invoice_payments/resume_partial/' . $order_id));
             $actions['lkn_resume_partial'] = array(
                 'url'  => $url,
                 'name' => __('Continue partial payment', 'wc-invoice-payment'),
@@ -4183,7 +4184,7 @@ final class WcPaymentInvoicePartial
                         html += '<hr style="border:none;border-top:1px dashed #ccc;margin:4px 0">';
                         html += '<div style="display:flex;justify-content:space-between;padding:2px 0"><span><?php echo esc_js(__('Remaining to pay:', 'wc-invoice-payment')); ?></span><strong style="color:#d63638">' + formatBrl(stillRemaining) + '</strong></div>';
                         html += '</div>';
-                        html += '<button id="lknWcipPayRemainingBtn" type="button" style="padding:12px 28px;font-size:15px;font-weight:600;background:#007cba;color:#fff;border:none;border-radius:4px;cursor:pointer" data-order-id="' + parentId + '" data-amount="' + stillRemaining + '">' + '<?php echo esc_js(__('Pagar restante', 'wc-invoice-payment')); ?>' + '</button>';
+                        html += '<button id="lknWcipPayRemainingBtn" type="button" style="padding:12px 28px;font-size:15px;font-weight:600;background:#007cba;color:#fff;border:none;border-radius:4px;cursor:pointer" data-order-id="' + parentId + '" data-order-key="' + (d.order_key || '') + '" data-amount="' + stillRemaining + '">' + '<?php echo esc_js(__('Pagar restante', 'wc-invoice-payment')); ?>' + '</button>';
                         html += '</div>';
                     }
 
@@ -4203,6 +4204,7 @@ final class WcPaymentInvoicePartial
                                 },
                                 body: JSON.stringify({
                                     orderId: parseInt(this.dataset.orderId),
+                                    orderKey: this.dataset.orderKey || '',
                                     partialAmount: parseFloat(this.dataset.amount),
                                     userId: <?php echo intval(get_current_user_id()); ?>
                                 })
@@ -4293,6 +4295,8 @@ final class WcPaymentInvoicePartial
         $pay_target_id = ($parent_id > 0) ? $parent_id : $order_id;
 
         $pay_rest_url = rest_url('invoice_payments/create_partial_payment');
+        $pay_target_order = wc_get_order($pay_target_id);
+        $pay_target_key = $pay_target_order ? $pay_target_order->get_order_key() : '';
         $nonce = wp_create_nonce('wp_rest');
         ?>
         <div class="lkn-wcip-partial-thankyou-card" style="background:#f8f9fa;border:2px solid #007cba;border-radius:8px;padding:24px;margin:24px 0;text-align:center">
@@ -4311,7 +4315,7 @@ final class WcPaymentInvoicePartial
                 <hr style="border:none;border-top:1px dashed #ccc;margin:4px 0">
                 <div style="display:flex;justify-content:space-between;padding:2px 0;font-size:15px;font-weight:600;color:#d63638"><span><?php esc_html_e('Saldo restante:', 'wc-invoice-payment'); ?></span><span><?php echo wp_kses_post(wc_price($remaining)); ?></span></div>
             </div>
-            <button id="lknWcipPayRemainingBtn" type="button" style="padding:12px 28px;font-size:15px;font-weight:600;background:#007cba;color:#fff;border:none;border-radius:4px;cursor:pointer" data-order-id="<?php echo esc_attr($pay_target_id); ?>" data-amount="<?php echo esc_attr($remaining); ?>"><?php esc_html_e('Pagar restante', 'wc-invoice-payment'); ?></button>
+            <button id="lknWcipPayRemainingBtn" type="button" style="padding:12px 28px;font-size:15px;font-weight:600;background:#007cba;color:#fff;border:none;border-radius:4px;cursor:pointer" data-order-id="<?php echo esc_attr($pay_target_id); ?>" data-order-key="<?php echo esc_attr($pay_target_key); ?>" data-amount="<?php echo esc_attr($remaining); ?>"><?php esc_html_e('Pagar restante', 'wc-invoice-payment'); ?></button>
         </div>
         <?php
     }
@@ -4403,6 +4407,7 @@ final class WcPaymentInvoicePartial
             'child_total'     => $child_total,
             'child_amount'    => $child_amount > 0 ? $child_amount : $confirmed,
             'children'        => $children,
+            'order_key'       => $parent_order->get_order_key(),
         ));
     }
 

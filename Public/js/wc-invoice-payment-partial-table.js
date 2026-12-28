@@ -76,6 +76,7 @@
             const data = {
                 partialAmount: partialValue,
                 orderId: lknWcipPartialTableVariables.orderId,
+                orderKey: lknWcipPartialTableVariables.orderKey || '',
             };
         
             // Envia a requisição POST para a REST API
@@ -120,6 +121,7 @@
             const data = {
                 partialAmount: lknWcipPartialTableVariables.totalToPay,
                 orderId: lknWcipPartialTableVariables.orderId,
+                orderKey: lknWcipPartialTableVariables.orderKey || '',
             };
         
             // Envia a requisição POST para a REST API

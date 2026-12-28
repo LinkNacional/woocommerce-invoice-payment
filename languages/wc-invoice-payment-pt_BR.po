@@ -2,9 +2,10 @@
 # Fonte de verdade no repositório. Importar em https://translate.wordpress.org/projects/wp-plugins/invoice-payment-for-woocommerce/
 msgid ""
 msgstr ""
-"Project-Id-Version: Link Invoice Payment for WooCommerce 2.14.2\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/invoice-payment-for-woocommerce\n"
-"POT-Creation-Date: 2026-12-28T12:34:12+00:00\n"
+"Project-Id-Version: Link Invoice Payment for WooCommerce 2.14.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/invoice-payment-"
+"for-woocommerce\n"
+"POT-Creation-Date: 2026-12-28T18:39:11+00:00\n"
 "PO-Revision-Date: 2026-10-20 09:10-0300\n"
 "Last-Translator: Link Nacional <ticket@linknacional.com>\n"
 "Language-Team: Português do Brasil\n"
@@ -52,7 +53,7 @@ msgstr "Visualização estendida"
 msgid "No items found."
 msgstr "Nenhum item encontrado."
 
-#: Admin/LknWcipListTable.php:413 Includes/WcPaymentInvoicePartial.php:1233
+#: Admin/LknWcipListTable.php:413 Includes/WcPaymentInvoicePartial.php:1234
 msgid "Select bulk action"
 msgstr "Selecionar ação em massa"
 
@@ -60,7 +61,7 @@ msgstr "Selecionar ação em massa"
 msgid "Bulk actions"
 msgstr "Ações em massa"
 
-#: Admin/LknWcipListTable.php:436 Includes/WcPaymentInvoicePartial.php:1245
+#: Admin/LknWcipListTable.php:436 Includes/WcPaymentInvoicePartial.php:1246
 msgid "Apply"
 msgstr "Aplicar"
 
@@ -150,9 +151,9 @@ msgstr "Selecionar tudo"
 #: Admin/WcPaymentInvoiceAdmin.php:2531 Admin/WcPaymentInvoiceAdmin.php:4347
 #: Includes/templates/partialTablesAdmin.php:38
 #: Includes/templates/partialTablesAdmin.php:71
-#: Includes/WcPaymentInvoicePartial.php:1257
-#: Includes/WcPaymentInvoicePartial.php:1294
-#: Includes/WcPaymentInvoicePartial.php:1449
+#: Includes/WcPaymentInvoicePartial.php:1258
+#: Includes/WcPaymentInvoicePartial.php:1295
+#: Includes/WcPaymentInvoicePartial.php:1450
 msgid "Status"
 msgstr "Status"
 
@@ -205,8 +206,8 @@ msgstr "Assinatura"
 #: Includes/WcPaymentInvoiceDonation.php:230
 #: Includes/WcPaymentInvoiceDonation.php:251
 #: Includes/WcPaymentInvoicePartial.php:100
-#: Includes/WcPaymentInvoicePartial.php:1926
-#: Includes/WcPaymentInvoicePartial.php:2372
+#: Includes/WcPaymentInvoicePartial.php:1927
+#: Includes/WcPaymentInvoicePartial.php:2373
 #: Includes/WcPaymentInvoicePartialGateway.php:18
 #: Includes/WcPaymentInvoicePartialGateway.php:20
 #: Includes/WcPaymentInvoiceSettings.php:60
@@ -229,11 +230,11 @@ msgstr "Inativa"
 #: Includes/templates/linknacional/main.php:138
 #: Includes/templates/saturno/main.php:59
 #: Includes/templates/saturno/main.php:123
-#: Includes/WcPaymentInvoiceLoaderRest.php:121
-#: Includes/WcPaymentInvoicePartial.php:1179
-#: Includes/WcPaymentInvoicePartial.php:1255
-#: Includes/WcPaymentInvoicePartial.php:1284
-#: Includes/WcPaymentInvoicePartial.php:1930
+#: Includes/WcPaymentInvoiceLoaderRest.php:120
+#: Includes/WcPaymentInvoicePartial.php:1180
+#: Includes/WcPaymentInvoicePartial.php:1256
+#: Includes/WcPaymentInvoicePartial.php:1285
+#: Includes/WcPaymentInvoicePartial.php:1931
 msgid "Invoice"
 msgstr "Fatura"
 
@@ -242,10 +243,10 @@ msgstr "Fatura"
 #: Admin/WcPaymentInvoiceAdmin.php:1382 Admin/WcPaymentInvoiceAdmin.php:2200
 #: Admin/WcPaymentInvoiceAdmin.php:2224 Admin/WcPaymentInvoiceAdmin.php:2838
 #: Admin/WcPaymentInvoiceAdmin.php:4646 Admin/WcPaymentInvoiceAdmin.php:4670
-#: Includes/WcPaymentInvoicePartial.php:1181
-#: Includes/WcPaymentInvoicePartial.php:1511
-#: Includes/WcPaymentInvoicePartial.php:1626
-#: Includes/WcPaymentInvoicePartial.php:1661
+#: Includes/WcPaymentInvoicePartial.php:1182
+#: Includes/WcPaymentInvoicePartial.php:1512
+#: Includes/WcPaymentInvoicePartial.php:1627
+#: Includes/WcPaymentInvoicePartial.php:1662
 msgid "Name"
 msgstr "Nome"
 
@@ -274,8 +275,8 @@ msgstr "Data de criação"
 #: Admin/LknWcipListTable.php:1631 Admin/WcPaymentInvoiceAdmin.php:700
 #: Admin/WcPaymentInvoiceAdmin.php:1238 Admin/WcPaymentInvoiceAdmin.php:2068
 #: Admin/WcPaymentInvoiceAdmin.php:2734 Admin/WcPaymentInvoiceAdmin.php:4575
-#: Includes/WcPaymentInvoicePartial.php:1548
-#: Includes/WcPaymentInvoicePartial.php:1663
+#: Includes/WcPaymentInvoicePartial.php:1549
+#: Includes/WcPaymentInvoicePartial.php:1664
 msgid "Due date"
 msgstr "Data de vencimento"
 
@@ -296,7 +297,7 @@ msgid "Invoices"
 msgstr "Faturas"
 
 #: Admin/WcPaymentInvoiceAdmin.php:189
-#: Includes/WcPaymentInvoicePartial.php:1178
+#: Includes/WcPaymentInvoicePartial.php:1179
 msgid "Downloading..."
 msgstr "Baixando..."
 
@@ -305,8 +306,8 @@ msgstr "Baixando..."
 #: Admin/WcPaymentInvoiceAdmin.php:1445 Admin/WcPaymentInvoiceAdmin.php:2210
 #: Admin/WcPaymentInvoiceAdmin.php:2234 Admin/WcPaymentInvoiceAdmin.php:2847
 #: Admin/WcPaymentInvoiceAdmin.php:4656 Admin/WcPaymentInvoiceAdmin.php:4681
-#: Includes/WcPaymentInvoicePartial.php:1182
-#: Includes/WcPaymentInvoicePartial.php:1630
+#: Includes/WcPaymentInvoicePartial.php:1183
+#: Includes/WcPaymentInvoicePartial.php:1631
 msgid "Amount"
 msgstr "Valor"
 
@@ -483,7 +484,7 @@ msgstr "Modelo de PDF do orçamento"
 #: Admin/WcPaymentInvoiceAdmin.php:590 Admin/WcPaymentInvoiceAdmin.php:1074
 #: Admin/WcPaymentInvoiceAdmin.php:1914 Admin/WcPaymentInvoiceAdmin.php:2612
 #: Admin/WcPaymentInvoiceAdmin.php:4423
-#: Includes/WcPaymentInvoicePartial.php:1463
+#: Includes/WcPaymentInvoicePartial.php:1464
 msgid "Default template"
 msgstr "Template padrão"
 
@@ -506,8 +507,8 @@ msgstr "Nome completo"
 #: Admin/WcPaymentInvoiceAdmin.php:644 Admin/WcPaymentInvoiceAdmin.php:1131
 #: Admin/WcPaymentInvoiceAdmin.php:1969 Admin/WcPaymentInvoiceAdmin.php:2666
 #: Admin/WcPaymentInvoiceAdmin.php:4480
-#: Includes/WcPaymentInvoicePartial.php:1258
-#: Includes/WcPaymentInvoicePartial.php:1297
+#: Includes/WcPaymentInvoicePartial.php:1259
+#: Includes/WcPaymentInvoicePartial.php:1298
 msgid "Customer"
 msgstr "Cliente"
 
@@ -536,14 +537,14 @@ msgstr "E-mail"
 #: Admin/WcPaymentInvoiceAdmin.php:669 Admin/WcPaymentInvoiceAdmin.php:1159
 #: Admin/WcPaymentInvoiceAdmin.php:1997 Admin/WcPaymentInvoiceAdmin.php:2691
 #: Admin/WcPaymentInvoiceAdmin.php:4508
-#: Includes/WcPaymentInvoicePartial.php:1519
+#: Includes/WcPaymentInvoicePartial.php:1520
 msgid "Country"
 msgstr "País"
 
 #: Admin/WcPaymentInvoiceAdmin.php:684 Admin/WcPaymentInvoiceAdmin.php:1175
 #: Admin/WcPaymentInvoiceAdmin.php:2013 Admin/WcPaymentInvoiceAdmin.php:2706
 #: Admin/WcPaymentInvoiceAdmin.php:4524
-#: Includes/WcPaymentInvoicePartial.php:1505
+#: Includes/WcPaymentInvoicePartial.php:1506
 msgid "Extra data"
 msgstr "Dados extra"
 
@@ -620,7 +621,7 @@ msgstr "Salvar"
 #: Includes/templates/comlogo2/main.php:153
 #: Includes/templates/linknacional/main.php:174
 #: Includes/templates/saturno/main.php:168
-#: Includes/WcPaymentInvoicePartial.php:1555
+#: Includes/WcPaymentInvoicePartial.php:1556
 msgid "Price"
 msgstr "Preço"
 
@@ -632,7 +633,7 @@ msgstr "Adicionar linha"
 #: Admin/WcPaymentInvoiceAdmin.php:824 Admin/WcPaymentInvoiceAdmin.php:1582
 #: Admin/WcPaymentInvoiceAdmin.php:2267 Admin/WcPaymentInvoiceAdmin.php:2875
 #: Admin/WcPaymentInvoiceAdmin.php:4730
-#: Includes/WcPaymentInvoicePartial.php:1580
+#: Includes/WcPaymentInvoicePartial.php:1581
 msgid "Footer notes"
 msgstr "Notas do rodapé"
 
@@ -649,7 +650,7 @@ msgstr "Aprovando..."
 
 #: Admin/WcPaymentInvoiceAdmin.php:869 Admin/WcPaymentInvoiceAdmin.php:1696
 #: Admin/WcPaymentInvoiceAdmin.php:4202
-#: Includes/WcPaymentInvoicePartial.php:1590
+#: Includes/WcPaymentInvoicePartial.php:1591
 msgid "Create Invoice"
 msgstr "Criar Fatura"
 
@@ -674,7 +675,7 @@ msgid "Edit invoice"
 msgstr "Editar faturas"
 
 #: Admin/WcPaymentInvoiceAdmin.php:994 Admin/WcPaymentInvoiceAdmin.php:2521
-#: Includes/WcPaymentInvoicePartial.php:1443
+#: Includes/WcPaymentInvoicePartial.php:1444
 msgid "Invoice details"
 msgstr "Detalhes da fatura"
 
@@ -685,12 +686,12 @@ msgstr "Template do PDF da fatura"
 
 #: Admin/WcPaymentInvoiceAdmin.php:1087 Admin/WcPaymentInvoiceAdmin.php:1927
 #: Admin/WcPaymentInvoiceAdmin.php:2625 Admin/WcPaymentInvoiceAdmin.php:4436
-#: Includes/WcPaymentInvoicePartial.php:1480
+#: Includes/WcPaymentInvoicePartial.php:1481
 msgid "Invoice PDF language"
 msgstr "Idioma do PDF da fatura"
 
 #: Admin/WcPaymentInvoiceAdmin.php:1188 Admin/WcPaymentInvoiceAdmin.php:2717
-#: Includes/WcPaymentInvoicePartial.php:1538
+#: Includes/WcPaymentInvoicePartial.php:1539
 msgid "Invoice actions"
 msgstr "Ações de fatura"
 
@@ -699,12 +700,12 @@ msgid "Invoice payment link"
 msgstr "Link de pagamento da fatura"
 
 #: Admin/WcPaymentInvoiceAdmin.php:1230 Admin/WcPaymentInvoiceAdmin.php:2725
-#: Includes/WcPaymentInvoicePartial.php:1543
+#: Includes/WcPaymentInvoicePartial.php:1544
 msgid "Select an action..."
 msgstr "Selecione uma ação..."
 
 #: Admin/WcPaymentInvoiceAdmin.php:1233 Admin/WcPaymentInvoiceAdmin.php:2728
-#: Includes/WcPaymentInvoicePartial.php:1544
+#: Includes/WcPaymentInvoicePartial.php:1545
 msgid "Send invoice to customer"
 msgstr "Enviar fatura para o cliente"
 
@@ -890,7 +891,7 @@ msgstr ""
 "agendada quando o pedido for pago: %3$s"
 
 #: Admin/WcPaymentInvoiceAdmin.php:3559 Admin/WcPaymentInvoiceAdmin.php:3603
-#: Includes/WcPaymentInvoicePartial.php:2079
+#: Includes/WcPaymentInvoicePartial.php:2080
 msgid "Security check failed"
 msgstr "Verificação de segurança falhou"
 
@@ -1183,8 +1184,8 @@ msgstr "Erro ao cancelar orçamento: "
 #: Includes/templates/partialTablesAdmin.php:37
 #: Includes/templates/partialTablesAdmin.php:70
 #: Includes/templates/saturno/main.php:131
-#: Includes/WcPaymentInvoicePartial.php:1259
-#: Includes/WcPaymentInvoicePartial.php:1300
+#: Includes/WcPaymentInvoicePartial.php:1260
+#: Includes/WcPaymentInvoicePartial.php:1301
 msgid "Date"
 msgstr "Data"
 
@@ -1424,7 +1425,7 @@ msgid "Actions"
 msgstr "Ações"
 
 #: Includes/templates/partialTablesAdmin.php:88
-#: Includes/WcPaymentInvoicePartial.php:1454
+#: Includes/WcPaymentInvoicePartial.php:1455
 msgid "Completed"
 msgstr "Completa"
 
@@ -1454,12 +1455,12 @@ msgid "Installment paid:"
 msgstr "Parcela paga:"
 
 #: Includes/templates/partialTablesClient.php:82
-#: Includes/WcPaymentInvoicePartial.php:4184
+#: Includes/WcPaymentInvoicePartial.php:4185
 msgid "Remaining to pay:"
 msgstr "Restante a pagar:"
 
 #: Includes/templates/partialTablesClient.php:90
-#: Includes/WcPaymentInvoicePartial.php:4166
+#: Includes/WcPaymentInvoicePartial.php:4167
 msgid "Total paid:"
 msgstr "Total pago:"
 
@@ -1563,7 +1564,7 @@ msgid "Goal:"
 msgstr "Meta:"
 
 #: Includes/WcPaymentInvoiceDonation.php:979
-#: Includes/WcPaymentInvoicePartial.php:2587
+#: Includes/WcPaymentInvoicePartial.php:2588
 msgid "Remaining:"
 msgstr "Restante:"
 
@@ -1687,8 +1688,8 @@ msgstr ""
 "funcionalidade, entre em contato."
 
 #: Includes/WcPaymentInvoiceEndpoint.php:38
-#: Includes/WcPaymentInvoiceEndpoint.php:86
-#: Includes/WcPaymentInvoiceEndpoint.php:577
+#: Includes/WcPaymentInvoiceEndpoint.php:82
+#: Includes/WcPaymentInvoiceEndpoint.php:507
 msgid "Invalid nonce."
 msgstr "Nonce inválido."
 
@@ -1697,114 +1698,104 @@ msgid "Order ID is required."
 msgstr "O ID do pedido é obrigatório."
 
 #: Includes/WcPaymentInvoiceEndpoint.php:52
-#: Includes/WcPaymentInvoiceEndpoint.php:100
-#: Includes/WcPaymentInvoiceEndpoint.php:338
-#: Includes/WcPaymentInvoiceEndpoint.php:504
-#: Includes/WcPaymentInvoiceEndpoint.php:590
-#: Includes/WcPaymentInvoiceEndpoint.php:692
+#: Includes/WcPaymentInvoiceEndpoint.php:96
+#: Includes/WcPaymentInvoiceEndpoint.php:268
+#: Includes/WcPaymentInvoiceEndpoint.php:434
+#: Includes/WcPaymentInvoiceEndpoint.php:520
+#: Includes/WcPaymentInvoiceEndpoint.php:543
+#: Includes/WcPaymentInvoiceEndpoint.php:623
 msgid "Order not found."
 msgstr "Pedido não encontrado."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:62
+#: Includes/WcPaymentInvoiceEndpoint.php:56
 msgid "You do not have permission to create partial payments for this order."
 msgstr ""
 "Você não tem permissão para criar pagamentos parciais para este pedido."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:68
-msgid "User does not match the order owner."
-msgstr "O usuário não corresponde ao proprietário do pedido."
-
-#: Includes/WcPaymentInvoiceEndpoint.php:73
-msgid "Access denied: order too old or invalid session."
-msgstr "Acesso negado: pedido muito antigo ou sessão inválida."
-
-#: Includes/WcPaymentInvoiceEndpoint.php:95
-#: Includes/WcPaymentInvoiceEndpoint.php:518
+#: Includes/WcPaymentInvoiceEndpoint.php:91
+#: Includes/WcPaymentInvoiceEndpoint.php:448
 msgid "Partial order ID is required."
 msgstr "O ID do pedido parcial é obrigatório."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:105
-#: Includes/WcPaymentInvoiceEndpoint.php:524
+#: Includes/WcPaymentInvoiceEndpoint.php:101
+#: Includes/WcPaymentInvoiceEndpoint.php:454
 msgid "Partial order not found or invalid."
 msgstr "Pedido parcial não encontrado ou inválido."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:115
+#: Includes/WcPaymentInvoiceEndpoint.php:107
 msgid "You do not have permission to cancel this partial payment."
 msgstr "Você não tem permissão para cancelar este pagamento parcial."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:121
-msgid "Access denied to cancel this payment."
-msgstr "Acesso negado para cancelar este pagamento."
-
-#: Includes/WcPaymentInvoiceEndpoint.php:332
-#: Includes/WcPaymentInvoiceEndpoint.php:585
+#: Includes/WcPaymentInvoiceEndpoint.php:262
+#: Includes/WcPaymentInvoiceEndpoint.php:515
 msgid "Invalid parameters."
 msgstr "Parâmetros inválidos."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:379
+#: Includes/WcPaymentInvoiceEndpoint.php:309
 msgid "Requested amount exceeds available payment amount."
 msgstr "O valor solicitado excede o valor disponível para pagamento."
 
 #. translators: %s: link to parent order
-#: Includes/WcPaymentInvoiceEndpoint.php:418
+#: Includes/WcPaymentInvoiceEndpoint.php:348
 #: Includes/WcPaymentInvoicePartial.php:293
 #, php-format
 msgid "Partial order created from order %s"
 msgstr "Pedido parcial criado a partir do pedido %s"
 
 #. translators: %s: link to partial order
-#: Includes/WcPaymentInvoiceEndpoint.php:425
+#: Includes/WcPaymentInvoiceEndpoint.php:355
 #: Includes/WcPaymentInvoicePartial.php:300
 #, php-format
 msgid "Partial order created: %s"
 msgstr "Pedido parcial criado: %s"
 
-#: Includes/WcPaymentInvoiceEndpoint.php:458
+#: Includes/WcPaymentInvoiceEndpoint.php:388
 #: Includes/WcPaymentInvoicePartial.php:331
 #: Includes/WcPaymentInvoicePartial.php:447
 msgid "Remaining balance (pay later)"
 msgstr "Saldo restante (pagar depois)"
 
-#: Includes/WcPaymentInvoiceEndpoint.php:508
-#: Includes/WcPaymentInvoicePartial.php:3023
-#: Includes/WcPaymentInvoicePartial.php:3812
+#: Includes/WcPaymentInvoiceEndpoint.php:438
+#: Includes/WcPaymentInvoicePartial.php:3024
+#: Includes/WcPaymentInvoicePartial.php:3813
 msgid "Partial payment cancelled."
 msgstr "Pagamento parcial cancelado."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:514
+#: Includes/WcPaymentInvoiceEndpoint.php:444
 msgid "Pending partial payment cancelled."
 msgstr "Pagamento parcial pendente cancelado."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:533
-#: Includes/WcPaymentInvoiceEndpoint.php:619
+#: Includes/WcPaymentInvoiceEndpoint.php:463
+#: Includes/WcPaymentInvoiceEndpoint.php:567
 msgid "Parent order not found."
 msgstr "Pedido principal não encontrado."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:538
+#: Includes/WcPaymentInvoiceEndpoint.php:468
 msgid "Invalid parent order."
 msgstr "Pedido principal inválido."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:566
+#: Includes/WcPaymentInvoiceEndpoint.php:496
 msgid "Partial payment cancelled successfully."
 msgstr "Pagamento parcial cancelado com sucesso."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:598
+#: Includes/WcPaymentInvoiceEndpoint.php:526
 msgid "Permission denied."
 msgstr "Permissão negada."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:602
-msgid "Access denied."
-msgstr "Acesso negado."
-
-#: Includes/WcPaymentInvoiceEndpoint.php:624
-msgid "Pending child order not found."
-msgstr "Pedido filho pendente não encontrado."
-
-#: Includes/WcPaymentInvoiceEndpoint.php:687
+#: Includes/WcPaymentInvoiceEndpoint.php:538
+#: Includes/WcPaymentInvoiceEndpoint.php:618
 msgid "Invalid order."
 msgstr "Pedido inválido."
 
-#: Includes/WcPaymentInvoiceEndpoint.php:772
+#: Includes/WcPaymentInvoiceEndpoint.php:550
+msgid "You do not have permission to resume this payment."
+msgstr "Você não tem permissão para retomar este pagamento."
+
+#: Includes/WcPaymentInvoiceEndpoint.php:572
+msgid "Pending child order not found."
+msgstr "Pedido filho pendente não encontrado."
+
+#: Includes/WcPaymentInvoiceEndpoint.php:703
 msgid "This payment has already been completed."
 msgstr "Este pagamento já foi concluído."
 
@@ -1953,7 +1944,7 @@ msgstr "Registros tradicionais estão desabilitados."
 
 #: Includes/WcPaymentInvoicePartial.php:48
 #: Includes/WcPaymentInvoicePartial.php:108
-#: Includes/WcPaymentInvoicePartial.php:651
+#: Includes/WcPaymentInvoicePartial.php:652
 msgid "Enter a valid amount for partial payment."
 msgstr "Informe um valor válido para o pagamento parcial."
 
@@ -1977,7 +1968,7 @@ msgstr "Erro: botão de finalizar pedido não encontrado."
 
 #: Includes/WcPaymentInvoicePartial.php:52
 #: Includes/WcPaymentInvoicePartial.php:102
-#: Includes/WcPaymentInvoicePartial.php:2647
+#: Includes/WcPaymentInvoicePartial.php:2648
 #: Includes/WcPaymentInvoiceSplitBlocksIntegration.php:54
 msgid "Split payment"
 msgstr "Dividir pagamento"
@@ -2077,7 +2068,7 @@ msgstr "Finalizando..."
 
 #: Includes/WcPaymentInvoicePartial.php:70
 #: Includes/WcPaymentInvoicePartial.php:126
-#: Includes/WcPaymentInvoicePartial.php:2647
+#: Includes/WcPaymentInvoicePartial.php:2648
 msgid "Start partial payment"
 msgstr "Iniciar pagamento parcial"
 
@@ -2088,7 +2079,7 @@ msgstr "Continuar"
 
 #: Includes/WcPaymentInvoicePartial.php:73
 #: Includes/WcPaymentInvoicePartial.php:129
-#: Includes/WcPaymentInvoicePartial.php:2664
+#: Includes/WcPaymentInvoicePartial.php:2665
 msgid "Continue payment"
 msgstr "Continuar pagamento"
 
@@ -2098,8 +2089,8 @@ msgid "Balance to pay later:"
 msgstr "Saldo para pagar depois:"
 
 #: Includes/WcPaymentInvoicePartial.php:101
-#: Includes/WcPaymentInvoicePartial.php:2609
-#: Includes/WcPaymentInvoicePartial.php:2627
+#: Includes/WcPaymentInvoicePartial.php:2610
+#: Includes/WcPaymentInvoicePartial.php:2628
 #: Includes/WcPaymentInvoiceSplitBlocksIntegration.php:53
 msgid "Check to split the payment."
 msgstr "Marque para dividir o pagamento."
@@ -2110,7 +2101,7 @@ msgid "Unavailable for partial payment"
 msgstr "Indisponível para pagamento parcial"
 
 #: Includes/WcPaymentInvoicePartial.php:106
-#: Includes/WcPaymentInvoicePartial.php:2621
+#: Includes/WcPaymentInvoicePartial.php:2622
 #: Includes/WcPaymentInvoiceSplitBlocksIntegration.php:58
 msgid "Maximum allowed amount:"
 msgstr "Valor máximo permitido:"
@@ -2152,221 +2143,221 @@ msgid "Partial payment cancelled"
 msgstr "Pagamento parcial cancelado"
 
 #. translators: %s: amount to pay
-#: Includes/WcPaymentInvoicePartial.php:647
+#: Includes/WcPaymentInvoicePartial.php:648
 #, php-format
 msgid "Are you sure you want to pay %s?"
 msgstr "Tem certeza que deseja pagar %s?"
 
-#: Includes/WcPaymentInvoicePartial.php:648
+#: Includes/WcPaymentInvoicePartial.php:649
 msgid "Are you sure you want to cancel this partial payment?"
 msgstr "Tem certeza que deseja cancelar este pagamento parcial?"
 
-#: Includes/WcPaymentInvoicePartial.php:652
+#: Includes/WcPaymentInvoicePartial.php:653
 msgid "Request error."
 msgstr "Erro na requisição."
 
-#: Includes/WcPaymentInvoicePartial.php:674
-#: Includes/WcPaymentInvoicePartial.php:3537
+#: Includes/WcPaymentInvoicePartial.php:675
+#: Includes/WcPaymentInvoicePartial.php:3538
 msgid "All partial payments have been completed."
 msgstr "Todos os pagamentos parciais foram concluídos."
 
-#: Includes/WcPaymentInvoicePartial.php:851
+#: Includes/WcPaymentInvoicePartial.php:852
 msgid "Payment already completed."
 msgstr "Pagamento já concluído."
 
-#: Includes/WcPaymentInvoicePartial.php:852
+#: Includes/WcPaymentInvoicePartial.php:853
 msgid "Copiar link de pagamento para enviar ao cliente."
 msgstr "Copiar link de pagamento para enviar ao cliente."
 
-#: Includes/WcPaymentInvoicePartial.php:854
+#: Includes/WcPaymentInvoicePartial.php:855
 msgid "Payment completed"
 msgstr "Pagamento concluído"
 
-#: Includes/WcPaymentInvoicePartial.php:855
+#: Includes/WcPaymentInvoicePartial.php:856
 msgid "Copiar link de pagamento"
 msgstr "Copiar link de pagamento"
 
-#: Includes/WcPaymentInvoicePartial.php:879
-#: Includes/WcPaymentInvoicePartial.php:899
+#: Includes/WcPaymentInvoicePartial.php:880
+#: Includes/WcPaymentInvoicePartial.php:900
 msgid "Link copiado!"
 msgstr "Link copiado!"
 
-#: Includes/WcPaymentInvoicePartial.php:904
+#: Includes/WcPaymentInvoicePartial.php:905
 msgid "Falha ao copiar. Link:"
 msgstr "Falha ao copiar. Link:"
 
-#: Includes/WcPaymentInvoicePartial.php:1127
+#: Includes/WcPaymentInvoicePartial.php:1128
 #: Includes/WcPaymentInvoiceSettings.php:44
 msgid "Faturas"
 msgstr "Faturas"
 
-#: Includes/WcPaymentInvoicePartial.php:1147
+#: Includes/WcPaymentInvoicePartial.php:1148
 msgid "You do not have permission to access this page."
 msgstr "Você não tem permissão para acessar esta página."
 
-#: Includes/WcPaymentInvoicePartial.php:1180
+#: Includes/WcPaymentInvoicePartial.php:1181
 msgid "Error generating invoice PDF"
 msgstr "Erro ao gerar o PDF da fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:1226
-#: Includes/WcPaymentInvoicePartial.php:1435
+#: Includes/WcPaymentInvoicePartial.php:1227
+#: Includes/WcPaymentInvoicePartial.php:1436
 msgid "New Invoice"
 msgstr "Nova fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:1236
+#: Includes/WcPaymentInvoicePartial.php:1237
 msgid "Bulk Actions"
 msgstr "Ações em massa"
 
-#: Includes/WcPaymentInvoicePartial.php:1237
+#: Includes/WcPaymentInvoicePartial.php:1238
 msgid "Change status to on-hold"
 msgstr "Alterar status para aguardando"
 
-#: Includes/WcPaymentInvoicePartial.php:1238
+#: Includes/WcPaymentInvoicePartial.php:1239
 msgid "Change status to processing"
 msgstr "Alterar status para processando"
 
-#: Includes/WcPaymentInvoicePartial.php:1239
+#: Includes/WcPaymentInvoicePartial.php:1240
 msgid "Change status to completed"
 msgstr "Alterar status para concluído"
 
-#: Includes/WcPaymentInvoicePartial.php:1256
-#: Includes/WcPaymentInvoicePartial.php:1291
+#: Includes/WcPaymentInvoicePartial.php:1257
+#: Includes/WcPaymentInvoicePartial.php:1292
 msgid "Invoice Total"
 msgstr "Total da fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:1260
-#: Includes/WcPaymentInvoicePartial.php:1305
+#: Includes/WcPaymentInvoicePartial.php:1261
+#: Includes/WcPaymentInvoicePartial.php:1306
 msgid "Due Date"
 msgstr "Vencimento"
 
-#: Includes/WcPaymentInvoicePartial.php:1261
-#: Includes/WcPaymentInvoicePartial.php:1308
+#: Includes/WcPaymentInvoicePartial.php:1262
+#: Includes/WcPaymentInvoicePartial.php:1309
 msgid "Action"
 msgstr "Ação"
 
 #. translators: %s: invoice number
-#: Includes/WcPaymentInvoicePartial.php:1287
+#: Includes/WcPaymentInvoicePartial.php:1288
 #, php-format
 msgid "Invoice %s"
 msgstr "Fatura %s"
 
-#: Includes/WcPaymentInvoicePartial.php:1298
+#: Includes/WcPaymentInvoicePartial.php:1299
 msgid "Guest"
 msgstr "Visitante"
 
-#: Includes/WcPaymentInvoicePartial.php:1310
+#: Includes/WcPaymentInvoicePartial.php:1311
 msgid "Mark Processing"
 msgstr "Marcar como processando"
 
-#: Includes/WcPaymentInvoicePartial.php:1315
+#: Includes/WcPaymentInvoicePartial.php:1316
 msgid "Mark Complete"
 msgstr "Marcar como concluído"
 
-#: Includes/WcPaymentInvoicePartial.php:1319
+#: Includes/WcPaymentInvoicePartial.php:1320
 msgid "View"
 msgstr "Ver"
 
-#: Includes/WcPaymentInvoicePartial.php:1322
-#: Includes/WcPaymentInvoicePartial.php:2191
+#: Includes/WcPaymentInvoicePartial.php:1323
+#: Includes/WcPaymentInvoicePartial.php:2192
 msgid "Download Invoice"
 msgstr "Baixar fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:1327
+#: Includes/WcPaymentInvoicePartial.php:1328
 msgid "Payment Link"
 msgstr "Link de pagamento"
 
-#: Includes/WcPaymentInvoicePartial.php:1337
+#: Includes/WcPaymentInvoicePartial.php:1338
 msgid "No invoices found."
 msgstr "Nenhuma fatura encontrada."
 
-#: Includes/WcPaymentInvoicePartial.php:1444
+#: Includes/WcPaymentInvoicePartial.php:1445
 msgid "Payer details"
 msgstr "Dados do pagador"
 
-#: Includes/WcPaymentInvoicePartial.php:1451
+#: Includes/WcPaymentInvoicePartial.php:1452
 msgid "Pending payment"
 msgstr "Pagamento pendente"
 
-#: Includes/WcPaymentInvoicePartial.php:1452
+#: Includes/WcPaymentInvoicePartial.php:1453
 msgid "Processing"
 msgstr "Processando"
 
-#: Includes/WcPaymentInvoicePartial.php:1453
+#: Includes/WcPaymentInvoicePartial.php:1454
 msgid "On hold"
 msgstr "Aguardando"
 
-#: Includes/WcPaymentInvoicePartial.php:1455
+#: Includes/WcPaymentInvoicePartial.php:1456
 msgid "Cancelled"
 msgstr "Cancelado"
 
-#: Includes/WcPaymentInvoicePartial.php:1456
+#: Includes/WcPaymentInvoicePartial.php:1457
 msgid "Refunded"
 msgstr "Estornado"
 
-#: Includes/WcPaymentInvoicePartial.php:1457
+#: Includes/WcPaymentInvoicePartial.php:1458
 msgid "Failed"
 msgstr "Falhou"
 
-#: Includes/WcPaymentInvoicePartial.php:1461
+#: Includes/WcPaymentInvoicePartial.php:1462
 msgid "Template do PDF da fatura"
 msgstr "Template do PDF da fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:1515
-#: Includes/WcPaymentInvoicePartial.php:1662
+#: Includes/WcPaymentInvoicePartial.php:1516
+#: Includes/WcPaymentInvoicePartial.php:1663
 msgid "E-mail"
 msgstr "E-mail"
 
-#: Includes/WcPaymentInvoicePartial.php:1559
+#: Includes/WcPaymentInvoicePartial.php:1560
 msgid "Nome"
 msgstr "Nome"
 
-#: Includes/WcPaymentInvoicePartial.php:1563
+#: Includes/WcPaymentInvoicePartial.php:1564
 msgid "Valor"
 msgstr "Valor"
 
-#: Includes/WcPaymentInvoicePartial.php:1575
+#: Includes/WcPaymentInvoicePartial.php:1576
 msgid "Adicionar linha"
 msgstr "Adicionar linha"
 
-#: Includes/WcPaymentInvoicePartial.php:1583
+#: Includes/WcPaymentInvoicePartial.php:1584
 msgid "Detalhes em HTML"
 msgstr "Detalhes em HTML"
 
-#: Includes/WcPaymentInvoicePartial.php:1591
-#: Includes/WcPaymentInvoicePartial.php:2598
+#: Includes/WcPaymentInvoicePartial.php:1592
+#: Includes/WcPaymentInvoicePartial.php:2599
 #: Includes/WcPaymentInvoiceQuote.php:1035
 #: Includes/WcPaymentInvoiceQuote.php:1157
 msgid "Cancelar"
 msgstr "Cancelar"
 
-#: Includes/WcPaymentInvoicePartial.php:1664
+#: Includes/WcPaymentInvoicePartial.php:1665
 msgid "Item name"
 msgstr "Nome do item"
 
-#: Includes/WcPaymentInvoicePartial.php:1665
+#: Includes/WcPaymentInvoicePartial.php:1666
 msgid "Item amount"
 msgstr "Valor do item"
 
 #. translators: %s: field label
-#: Includes/WcPaymentInvoicePartial.php:1671
+#: Includes/WcPaymentInvoicePartial.php:1672
 #, php-format
 msgid "Required field: %s"
 msgstr "Campo obrigatório: %s"
 
-#: Includes/WcPaymentInvoicePartial.php:1705
+#: Includes/WcPaymentInvoicePartial.php:1706
 msgid "At least one item must be added to the invoice."
 msgstr "Pelo menos um item deve ser adicionado à fatura."
 
-#: Includes/WcPaymentInvoicePartial.php:1721
+#: Includes/WcPaymentInvoicePartial.php:1722
 msgid "Erro ao criar a fatura"
 msgstr "Erro ao criar a fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:1795
+#: Includes/WcPaymentInvoicePartial.php:1796
 msgid "Vendedor"
 msgstr "Vendedor"
 
 #. translators: %1$s: edit invoice URL, %2$s: vendor name
-#: Includes/WcPaymentInvoicePartial.php:1799
+#: Includes/WcPaymentInvoicePartial.php:1800
 #, php-format
 msgid ""
 "Esta <a href=\"%1$s\" target=\"_blank\">fatura</a> foi criada pelo vendedor: "
@@ -2375,81 +2366,81 @@ msgstr ""
 "Esta <a href=\"%1$s\" target=\"_blank\">fatura</a> foi criada pelo vendedor: "
 "%2$s"
 
-#: Includes/WcPaymentInvoicePartial.php:1933
-#: Includes/WcPaymentInvoicePartial.php:2516
+#: Includes/WcPaymentInvoicePartial.php:1934
+#: Includes/WcPaymentInvoicePartial.php:2517
 msgid "Pedido"
 msgstr "Pedido"
 
-#: Includes/WcPaymentInvoicePartial.php:2084
+#: Includes/WcPaymentInvoicePartial.php:2085
 msgid "You do not have permission to download this invoice"
 msgstr "Você não tem permissão para baixar esta fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:2129
+#: Includes/WcPaymentInvoicePartial.php:2130
 msgid "Error generating PDF"
 msgstr "Erro ao gerar o PDF"
 
-#: Includes/WcPaymentInvoicePartial.php:2184
+#: Includes/WcPaymentInvoicePartial.php:2185
 msgid "Invoice Actions"
 msgstr "Ações da fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:2197
+#: Includes/WcPaymentInvoicePartial.php:2198
 msgid "Invoice Payment Link"
 msgstr "Link de pagamento da fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:2203
+#: Includes/WcPaymentInvoicePartial.php:2204
 msgid "Compartilhar Link"
 msgstr "Compartilhar Link"
 
-#: Includes/WcPaymentInvoicePartial.php:2213
+#: Includes/WcPaymentInvoicePartial.php:2214
 msgid "Compartilhe com"
 msgstr "Compartilhe com"
 
-#: Includes/WcPaymentInvoicePartial.php:2224
+#: Includes/WcPaymentInvoicePartial.php:2225
 msgid "Link de fatura"
 msgstr "Link de fatura"
 
-#: Includes/WcPaymentInvoicePartial.php:2231
+#: Includes/WcPaymentInvoicePartial.php:2232
 msgid "Ou copie o link"
 msgstr "Ou copie o link"
 
-#: Includes/WcPaymentInvoicePartial.php:2257
+#: Includes/WcPaymentInvoicePartial.php:2258
 msgid "Confira este link de pagamento: "
 msgstr "Confira este link de pagamento: "
 
-#: Includes/WcPaymentInvoicePartial.php:2464
+#: Includes/WcPaymentInvoicePartial.php:2465
 msgid "You have pending partial payments:"
 msgstr "Você tem pagamentos parciais pendentes:"
 
-#: Includes/WcPaymentInvoicePartial.php:2466
+#: Includes/WcPaymentInvoicePartial.php:2467
 msgid "You started a partial payment and did not complete it:"
 msgstr "Você iniciou um pagamento parcial e não o concluiu:"
 
-#: Includes/WcPaymentInvoicePartial.php:2581
+#: Includes/WcPaymentInvoicePartial.php:2582
 msgid "Paid:"
 msgstr "Pago:"
 
-#: Includes/WcPaymentInvoicePartial.php:2584
+#: Includes/WcPaymentInvoicePartial.php:2585
 msgid "Pending:"
 msgstr "Pendente:"
 
-#: Includes/WcPaymentInvoicePartial.php:2594
-#: Includes/WcPaymentInvoicePartial.php:2596
+#: Includes/WcPaymentInvoicePartial.php:2595
+#: Includes/WcPaymentInvoicePartial.php:2597
 msgid "Continuar"
 msgstr "Continuar"
 
-#: Includes/WcPaymentInvoicePartial.php:2619
+#: Includes/WcPaymentInvoicePartial.php:2620
 msgid "Minimum amount per installment:"
 msgstr "Valor mínimo por parcela:"
 
-#: Includes/WcPaymentInvoicePartial.php:2621
+#: Includes/WcPaymentInvoicePartial.php:2622
 msgid "without fees or discounts"
 msgstr "sem taxas ou descontos"
 
-#: Includes/WcPaymentInvoicePartial.php:2640
+#: Includes/WcPaymentInvoicePartial.php:2641
 msgid "How it works?"
 msgstr "Como funciona?"
 
-#: Includes/WcPaymentInvoicePartial.php:2640
+#: Includes/WcPaymentInvoicePartial.php:2641
 msgid ""
 "You pay a portion now and the rest later. The amount entered will be charged "
 "now, and the remaining balance will be available for future payment."
@@ -2457,7 +2448,7 @@ msgstr ""
 "Você paga uma parte agora e o restante depois. O valor informado será "
 "cobrado agora e o saldo restante ficará disponível para pagamento futuro."
 
-#: Includes/WcPaymentInvoicePartial.php:2651
+#: Includes/WcPaymentInvoicePartial.php:2652
 msgid ""
 "Enter the partial payment amount and click \"Split payment\" before "
 "finalizing."
@@ -2465,7 +2456,7 @@ msgstr ""
 "Informe o valor do pagamento parcial e clique em \"Dividir pagamento\" antes "
 "de finalizar."
 
-#: Includes/WcPaymentInvoicePartial.php:2654
+#: Includes/WcPaymentInvoicePartial.php:2655
 msgid ""
 "After checking, wait for the \"Partial Payment\" gateway to appear before "
 "proceeding."
@@ -2473,36 +2464,36 @@ msgstr ""
 "Após marcar, aguarde o gateway \"Pagamento Parcial\" aparecer antes de "
 "prosseguir."
 
-#: Includes/WcPaymentInvoicePartial.php:2760
-#: Includes/WcPaymentInvoicePartial.php:2892
+#: Includes/WcPaymentInvoicePartial.php:2761
+#: Includes/WcPaymentInvoicePartial.php:2893
 msgid "Partial Payment (remaining balance)"
 msgstr "Pagamento Parcial (saldo restante)"
 
-#: Includes/WcPaymentInvoicePartial.php:2764
+#: Includes/WcPaymentInvoicePartial.php:2765
 msgid "Pagamento Parcial"
 msgstr "Pagamento Parcial"
 
-#: Includes/WcPaymentInvoicePartial.php:2907
+#: Includes/WcPaymentInvoicePartial.php:2908
 msgid "Enter a valid amount."
 msgstr "Informe um valor válido."
 
-#: Includes/WcPaymentInvoicePartial.php:2911
-#: Includes/WcPaymentInvoicePartial.php:3111
+#: Includes/WcPaymentInvoicePartial.php:2912
+#: Includes/WcPaymentInvoicePartial.php:3112
 msgid "Carrinho vazio."
 msgstr "Carrinho vazio."
 
-#: Includes/WcPaymentInvoicePartial.php:2918
+#: Includes/WcPaymentInvoicePartial.php:2919
 msgid "O valor parcial deve ser menor que o total do carrinho."
 msgstr "O valor parcial deve ser menor que o total do carrinho."
 
 #. translators: %s: minimum partial amount
-#: Includes/WcPaymentInvoicePartial.php:2927
+#: Includes/WcPaymentInvoicePartial.php:2928
 #, php-format
 msgid "The minimum amount for partial payment is %s."
 msgstr "O valor mínimo para pagamento parcial é %s."
 
 #. translators: %1$s: minimum amount, %2$s: remaining amount
-#: Includes/WcPaymentInvoicePartial.php:2946
+#: Includes/WcPaymentInvoicePartial.php:2947
 #, php-format
 msgid ""
 "The remaining amount (%2$s) cannot be less than the minimum for partial "
@@ -2511,104 +2502,104 @@ msgstr ""
 "O valor restante (%2$s) não pode ser menor que o mínimo para pagamento "
 "parcial (%1$s). Ajuste o valor informado."
 
-#: Includes/WcPaymentInvoicePartial.php:3148
+#: Includes/WcPaymentInvoicePartial.php:3149
 msgid "Frete"
 msgstr "Frete"
 
-#: Includes/WcPaymentInvoicePartial.php:3175
+#: Includes/WcPaymentInvoicePartial.php:3176
 #: Includes/WcPaymentInvoicePartialGateway.php:92
 msgid "Partial payment started. Waiting for first payment."
 msgstr "Pagamento parcial iniciado. Aguardando o primeiro pagamento."
 
-#: Includes/WcPaymentInvoicePartial.php:3181
+#: Includes/WcPaymentInvoicePartial.php:3182
 msgid "Order status changed to Partial payment."
 msgstr "Status do pedido alterado para Pagamento parcial."
 
 #. translators: %s: remaining amount
-#: Includes/WcPaymentInvoicePartial.php:3584
+#: Includes/WcPaymentInvoicePartial.php:3585
 #, php-format
 msgid "Partial payment completed. Remaining to pay: %s"
 msgstr "Pagamento parcial concluído. Restante a pagar: %s"
 
-#: Includes/WcPaymentInvoicePartial.php:3730
+#: Includes/WcPaymentInvoicePartial.php:3731
 msgid "Continue partial payment"
 msgstr "Continuar pagamento parcial"
 
-#: Includes/WcPaymentInvoicePartial.php:3741
+#: Includes/WcPaymentInvoicePartial.php:3742
 msgid "Cancel partial payment"
 msgstr "Cancelar pagamento parcial"
 
-#: Includes/WcPaymentInvoicePartial.php:3879
+#: Includes/WcPaymentInvoicePartial.php:3880
 msgid "P. parcial"
 msgstr "P. parcial"
 
 #. translators: %1$s: shipping method title, %2$s: shipping cost
-#: Includes/WcPaymentInvoicePartial.php:4075
+#: Includes/WcPaymentInvoicePartial.php:4076
 #, php-format
 msgid "Frete escolhido no pagamento anterior: %1$s (%2$s)"
 msgstr "Frete escolhido no pagamento anterior: %1$s (%2$s)"
 
-#: Includes/WcPaymentInvoicePartial.php:4104
+#: Includes/WcPaymentInvoicePartial.php:4105
 msgid "Loading payment information..."
 msgstr "Carregando informações de pagamento..."
 
-#: Includes/WcPaymentInvoicePartial.php:4143
+#: Includes/WcPaymentInvoicePartial.php:4144
 msgid "Payment Processed"
 msgstr "Pagamento processado"
 
-#: Includes/WcPaymentInvoicePartial.php:4145
-#: Includes/WcPaymentInvoicePartial.php:4175
-#: Includes/WcPaymentInvoicePartial.php:4301
+#: Includes/WcPaymentInvoicePartial.php:4146
+#: Includes/WcPaymentInvoicePartial.php:4176
+#: Includes/WcPaymentInvoicePartial.php:4305
 msgid "Subtotal + Shipping:"
 msgstr "Subtotal + Frete:"
 
-#: Includes/WcPaymentInvoicePartial.php:4150
+#: Includes/WcPaymentInvoicePartial.php:4151
 msgid "installment (base):"
 msgstr "parcela (base):"
 
-#: Includes/WcPaymentInvoicePartial.php:4152
-#: Includes/WcPaymentInvoicePartial.php:4179
-#: Includes/WcPaymentInvoicePartial.php:4306
+#: Includes/WcPaymentInvoicePartial.php:4153
+#: Includes/WcPaymentInvoicePartial.php:4180
+#: Includes/WcPaymentInvoicePartial.php:4310
 msgid "+ Fees/Discounts:"
 msgstr "+ Taxas/Descontos:"
 
-#: Includes/WcPaymentInvoicePartial.php:4154
-#: Includes/WcPaymentInvoicePartial.php:4181
-#: Includes/WcPaymentInvoicePartial.php:4308
+#: Includes/WcPaymentInvoicePartial.php:4155
+#: Includes/WcPaymentInvoicePartial.php:4182
+#: Includes/WcPaymentInvoicePartial.php:4312
 msgid "Total charged:"
 msgstr "Total cobrado:"
 
-#: Includes/WcPaymentInvoicePartial.php:4168
+#: Includes/WcPaymentInvoicePartial.php:4169
 msgid "Summary of amounts paid in partial payment installments."
 msgstr "Resumo dos valores pagos nas parcelas do pagamento parcial."
 
-#: Includes/WcPaymentInvoicePartial.php:4173
-#: Includes/WcPaymentInvoicePartial.php:4299
+#: Includes/WcPaymentInvoicePartial.php:4174
+#: Includes/WcPaymentInvoicePartial.php:4303
 msgid "Partial Payment Made"
 msgstr "Pagamento parcial realizado"
 
-#: Includes/WcPaymentInvoicePartial.php:4177
-#: Includes/WcPaymentInvoicePartial.php:4304
+#: Includes/WcPaymentInvoicePartial.php:4178
+#: Includes/WcPaymentInvoicePartial.php:4308
 msgid "Paid now:"
 msgstr "Pago agora:"
 
-#: Includes/WcPaymentInvoicePartial.php:4186
-#: Includes/WcPaymentInvoicePartial.php:4214
-#: Includes/WcPaymentInvoicePartial.php:4314
+#: Includes/WcPaymentInvoicePartial.php:4187
+#: Includes/WcPaymentInvoicePartial.php:4216
+#: Includes/WcPaymentInvoicePartial.php:4318
 msgid "Pagar restante"
 msgstr "Pagar restante"
 
-#: Includes/WcPaymentInvoicePartial.php:4197
+#: Includes/WcPaymentInvoicePartial.php:4198
 #: Includes/WcPaymentInvoiceQuote.php:939
 #: Includes/WcPaymentInvoiceQuote.php:1064
 msgid "Processando..."
 msgstr "Processando..."
 
-#: Includes/WcPaymentInvoicePartial.php:4212
+#: Includes/WcPaymentInvoicePartial.php:4214
 msgid "Erro ao processar. Tente novamente."
 msgstr "Erro ao processar. Tente novamente."
 
-#: Includes/WcPaymentInvoicePartial.php:4312
+#: Includes/WcPaymentInvoicePartial.php:4316
 msgid "Saldo restante:"
 msgstr "Saldo restante:"
 
@@ -3563,6 +3554,18 @@ msgstr "Pagamento por Orçamento"
 #: Public/js/wc-invoice-quote-blocks.js:12
 msgid "Solicite um orçamento personalizado para seus produtos."
 msgstr "Solicite um orçamento personalizado para seus produtos."
+
+#~ msgid "User does not match the order owner."
+#~ msgstr "O usuário não corresponde ao proprietário do pedido."
+
+#~ msgid "Access denied: order too old or invalid session."
+#~ msgstr "Acesso negado: pedido muito antigo ou sessão inválida."
+
+#~ msgid "Access denied to cancel this payment."
+#~ msgstr "Acesso negado para cancelar este pagamento."
+
+#~ msgid "Access denied."
+#~ msgstr "Acesso negado."
 
 #~ msgid "%1$s of %2$s"
 #~ msgstr "%1$s de %2$s"

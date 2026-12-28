@@ -1,3 +1,8 @@
+# 2.14.3 - 28/12/2026
+* Correção: Pagamento parcial agora exige prova de posse do pedido (order key) em criar, cancelar, substituir e retomar, inclusive para visitantes (não usa mais a idade do pedido nem o userId enviado pelo cliente).
+* Correção: A rota `resume_partial` deixou de ser pública e valida a order key do pedido.
+* Correção: Links e botões de pagamento parcial enviam a order key do pedido.
+
 # 2.14.2 - 28/12/2026
 * Correção: Aprovar/cancelar orçamento no frontend agora exige que o orçamento pertença ao usuário atual (ou order key válida para visitantes), amarra o nonce ao ID do orçamento e valida o status antes de cancelar.
 

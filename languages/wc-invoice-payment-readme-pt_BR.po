@@ -265,6 +265,19 @@ msgstr "Adicione uma nova fatura utilizando nosso conveniente gerador de faturas
 #, gp-priority: low
 msgid ""
 "<em>12/28/2026</em>\n"
+"* Fix: Partial payment now requires proof of order ownership (order key) for create, cancel, replace and resume, including for guests (no longer relies on order recency or client-supplied userId).\n"
+"* Fix: `resume_partial` route is no longer public and validates the order key.\n"
+"* Fix: Partial payment links and buttons now send the order key."
+msgstr ""
+"`<em>28/12/2026</em>`  \n"
+"* Correção: Pagamento parcial agora exige prova de posse do pedido (order key) em criar, cancelar, substituir e retomar, inclusive para visitantes (não usa mais a idade do pedido nem o userId enviado pelo cliente).\n"
+"* Correção: A rota `resume_partial` deixou de ser pública e valida a order key do pedido.\n"
+"* Correção: Links e botões de pagamento parcial enviam a order key do pedido."
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<em>12/28/2026</em>\n"
 "* Fix: Quote approve/cancel now require the quote to belong to the current user (or a valid order key for guests), bind the nonce to the quote ID, and validate the quote status before cancelling."
 msgstr ""
 "`<em>28/12/2026</em>`  \n"
