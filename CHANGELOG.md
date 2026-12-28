@@ -1,3 +1,6 @@
+# 2.14.2 - 28/12/2026
+* Correção: Aprovar/cancelar orçamento no frontend agora exige que o orçamento pertença ao usuário atual (ou order key válida para visitantes), amarra o nonce ao ID do orçamento e valida o status antes de cancelar.
+
 # 2.14.1 - 14/12/2026
 * Correção: Restringe as ações administrativas de orçamento a usuários com manage_woocommerce, valida que o pedido é um orçamento em status permitido e usa nonce dedicado.
 

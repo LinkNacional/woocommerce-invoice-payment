@@ -509,7 +509,7 @@ final class WcPaymentInvoiceQuote
                     ),
                     wc_get_account_endpoint_url( 'orders' )
                 ),
-                'lkn_wcip_approve_quote'
+                'lkn_wcip_approve_quote_' . $quoteOrder->get_id()
             ),
             'cancelUrl' => $quoteOrder->get_cancel_order_url(wc_get_page_permalink('myaccount')),
             'confirmApprove' => __('Are you sure you want to approve this quote?', 'wc-invoice-payment'),
@@ -537,18 +537,19 @@ final class WcPaymentInvoiceQuote
             return;
         }
 
-        // Verificar nonce de segurança
-        $nonce = isset($_GET['_wpnonce']) ? sanitize_text_field(wp_unslash($_GET['_wpnonce'])) : '';
-        if (!$nonce || !wp_verify_nonce($nonce, 'lkn_wcip_approve_quote')) {
-            wp_die(esc_html__('Invalid security action.', 'wc-invoice-payment'));
-        }
-
         // Verificar se o quote_id foi fornecido
         if (!isset($_GET['quote_id']) || empty($_GET['quote_id'])) {
             wp_die(esc_html__('Quote ID not provided.', 'wc-invoice-payment'));
         }
 
         $quote_id = intval($_GET['quote_id']);
+
+        // Verificar nonce de segurança amarrado ao orçamento
+        $nonce = isset($_GET['_wpnonce']) ? sanitize_text_field(wp_unslash($_GET['_wpnonce'])) : '';
+        if (!$nonce || !wp_verify_nonce($nonce, 'lkn_wcip_approve_quote_' . $quote_id)) {
+            wp_die(esc_html__('Invalid security action.', 'wc-invoice-payment'));
+        }
+
         $quote_order = wc_get_order($quote_id);
 
         // Verificar se o pedido existe
@@ -559,6 +560,11 @@ final class WcPaymentInvoiceQuote
         // Verificar se é realmente um orçamento
         if ($quote_order->get_meta('lkn_is_quote') !== 'yes') {
             wp_die(esc_html__('This order is not a quote.', 'wc-invoice-payment'));
+        }
+
+        // Verificar se o usuário atual é o dono do orçamento ou gerencia a loja
+        if (!current_user_can('manage_woocommerce') && (int) $quote_order->get_customer_id() !== get_current_user_id()) {
+            wp_die(esc_html__('You do not have permission to manage this quote.', 'wc-invoice-payment'));
         }
 
         // Verificar se o status permite aprovação
@@ -924,8 +930,9 @@ final class WcPaymentInvoiceQuote
         // Localizar dados para JavaScript
         wp_localize_script('wc-invoice-quote-approval', 'wcInvoiceQuoteApproval', array(
             'ajaxUrl' => admin_url('admin-ajax.php'),
-            'nonce' => wp_create_nonce('lkn_wcip_quote_action'),
+            'nonce' => wp_create_nonce('lkn_wcip_quote_action_' . $order->get_id()),
             'quoteId' => $order->get_id(),
+            'orderKey' => $order->get_order_key(),
             'texts' => array(
                 'confirmApprove' => __('Tem certeza que deseja aprovar este orçamento?', 'wc-invoice-payment'),
                 'confirmCancel' => __('Tem certeza que deseja cancelar este orçamento?', 'wc-invoice-payment'),
@@ -1048,8 +1055,9 @@ final class WcPaymentInvoiceQuote
         // Localizar dados para JavaScript
         wp_localize_script('wc-invoice-quote-approval', 'wcInvoiceQuoteApproval', array(
             'ajaxUrl' => admin_url('admin-ajax.php'),
-            'nonce' => wp_create_nonce('lkn_wcip_quote_action'),
+            'nonce' => wp_create_nonce('lkn_wcip_quote_action_' . $order->get_id()),
             'quoteId' => $order->get_id(),
+            'orderKey' => $order->get_order_key(),
             'texts' => array(
                 'confirmApprove' => __('Tem certeza que deseja aprovar este orçamento?', 'wc-invoice-payment'),
                 'confirmCancel' => __('Tem certeza que deseja cancelar este orçamento?', 'wc-invoice-payment'),
