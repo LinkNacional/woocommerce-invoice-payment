@@ -211,7 +211,7 @@ ob_start();
 
         <div style="text-align: center; width: 100%; opacity: 0.2; font-size: 0.8em; margin-top: 12px;">
             <a
-                href="https://www.linknacional.com.br/pagamento-internacional/"
+                href="https://www.linknacional.com/pagamento-internacional/"
                 style="text-decoration: none;"
             >
                 <?php esc_html_e('Invoice By Link Nacional', 'wc-invoice-payment'); ?>

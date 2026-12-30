@@ -30,8 +30,8 @@ msgid "<strong>Item Donation Marketplace for WooCommerce</strong> – This featu
 msgstr "<strong>Marketplace de Doação de Itens para WooCommerce</strong> - Este recurso permite que seus usuários (doadores) listem itens que desejam doar (por exemplo, um sofá, roupas, alimentos). Outros usuários (beneficiários) podem então procurar o site e solicitar receber esses itens."
 
 #. Found in description list item.
-msgid "<strong><a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> Donation Product Type</strong> – Allows you to create a special \"Donation\" product type for receiving open-value monetary donations, where the donor defines the amount they wish to contribute."
-msgstr "<strong>Tipo de Produto de Doação do <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a></strong> - Permite que você crie um tipo de produto especial de \"Doação\" para receber doações monetárias de valor aberto, onde o doador define o valor que deseja contribuir."
+msgid "<strong><a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> Donation Product Type</strong> – Allows you to create a special \"Donation\" product type for receiving open-value monetary donations, where the donor defines the amount they wish to contribute."
+msgstr "<strong>Tipo de Produto de Doação do <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a></strong> - Permite que você crie um tipo de produto especial de \"Doação\" para receber doações monetárias de valor aberto, onde o doador define o valor que deseja contribuir."
 
 #. Found in description list item.
 msgid "<strong>Quotes</strong> – Create custom quotes or allow your customers to request a proposal directly on your site, fully integrated with your store's products."
@@ -50,16 +50,16 @@ msgid "And much more!"
 msgstr "E muito mais!"
 
 #. Found in description paragraph.
-msgid "Now enhanced with even more advanced features, <strong>Link Invoice Payment</strong> is the perfect tool for flexible and professional invoicing in your <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> store."
-msgstr "Agora com recursos ainda mais avançados, o <strong>Link de Pagamento de Faturas</strong> é a ferramenta ideal para uma cobrança flexível e profissional na sua loja <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>."
+msgid "Now enhanced with even more advanced features, <strong>Link Invoice Payment</strong> is the perfect tool for flexible and professional invoicing in your <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> store."
+msgstr "Agora com recursos ainda mais avançados, o <strong>Link de Pagamento de Faturas</strong> é a ferramenta ideal para uma cobrança flexível e profissional na sua loja <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a>."
 
 #. Found in description paragraph.
-msgid "The <strong>Link Invoice Payment</strong> plugin is a powerful and free extension for <strong><a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a></strong>, designed to simplify online billing — whether for one-time or subscription (recurring) invoices. With <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/faturas/\">Link Invoice Payment</a> plugin for WooCommerce, you can easily generate both <strong>one-time</strong> and <strong>recurring</strong> invoices and send them to your customers via email, WhatsApp, or social networks — complete with a secure payment link. One of its biggest advantages is the ability to offer multiple payment options to settle the invoice."
-msgstr "O plugin <strong>Link Invoice Payment</strong> é uma poderosa e gratuita extensão para o <strong><a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a></strong>, criada para simplificar a cobrança on-line — seja para faturas de uma única vez ou para assinaturas (recorrentes). Com o plugin <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/faturas/\">Link Invoice Payment</a> para WooCommerce, você pode gerar facilmente faturas <strong>de uma única vez</strong> e <strong>recorrentes</strong> e enviá-las aos seus clientes por e-mail, WhatsApp ou redes sociais — com uma link de pagamento seguro incluso. Uma de suas maiores vantagens é a habilidade de oferecer várias opções de pagamento para quitar a fatura."
+msgid "The <strong>Link Invoice Payment</strong> plugin is a powerful and free extension for <strong><a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a></strong>, designed to simplify online billing — whether for one-time or subscription (recurring) invoices. With <a href=\"https://www.linknacional.com/wordpress/woocommerce/faturas/\">Link Invoice Payment</a> plugin for WooCommerce, you can easily generate both <strong>one-time</strong> and <strong>recurring</strong> invoices and send them to your customers via email, WhatsApp, or social networks — complete with a secure payment link. One of its biggest advantages is the ability to offer multiple payment options to settle the invoice."
+msgstr "O plugin <strong>Link Invoice Payment</strong> é uma poderosa e gratuita extensão para o <strong><a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a></strong>, criada para simplificar a cobrança on-line — seja para faturas de uma única vez ou para assinaturas (recorrentes). Com o plugin <a href=\"https://www.linknacional.com/wordpress/woocommerce/faturas/\">Link Invoice Payment</a> para WooCommerce, você pode gerar facilmente faturas <strong>de uma única vez</strong> e <strong>recorrentes</strong> e enviá-las aos seus clientes por e-mail, WhatsApp ou redes sociais — com uma link de pagamento seguro incluso. Uma de suas maiores vantagens é a habilidade de oferecer várias opções de pagamento para quitar a fatura."
 
 #. Found in description list item.
-msgid "<strong>Partial Order Payments in <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a></strong> – Allow customers to pay part of an order upfront using multiple payment methods"
-msgstr "<strong>Pagamentos Parciais de Pedidos no <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a></strong> – Permita que os clientes paguem uma parte do pedido antecipadamente utilizando múltiplos métodos de pagamento."
+msgid "<strong>Partial Order Payments in <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a></strong> – Allow customers to pay part of an order upfront using multiple payment methods"
+msgstr "<strong>Pagamentos Parciais de Pedidos no <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a></strong> – Permita que os clientes paguem uma parte do pedido antecipadamente utilizando múltiplos métodos de pagamento."
 
 #. Found in description list item.
 msgid "<strong>Multi-language Support</strong> – Display invoices in the language preferred by your customer"
@@ -126,12 +126,12 @@ msgid "See all generated subscriptions."
 msgstr "Veja todas as assinaturas geradas."
 
 #. Found in description list item.
-msgid "To list invoices click on \"Invoices\" in the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> sidebar."
-msgstr "Para listar faturas, clique em \"Faturas\" na barra lateral do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>."
+msgid "To list invoices click on \"Invoices\" in the <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> sidebar."
+msgstr "Para listar faturas, clique em \"Faturas\" na barra lateral do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a>."
 
 #. Found in description list item.
-msgid "To list subscriptions click on \"Subscriptions\" in the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> sidebar."
-msgstr "Para listar as assinaturas, clique em \"Assinaturas\" na barra lateral do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>."
+msgid "To list subscriptions click on \"Subscriptions\" in the <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> sidebar."
+msgstr "Para listar as assinaturas, clique em \"Assinaturas\" na barra lateral do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a>."
 
 #. Found in description list item.
 msgid "Choose between standard or recurring invoices, input necessary details, and save."
@@ -150,8 +150,8 @@ msgid "Configure default settings such as PDF template, logo URL, footer, sender
 msgstr "Configure as configurações padrão, como o modelo de PDF, URL do logo, rodapé, detalhes do remetente e o texto que precede o link de pagamento."
 
 #. Found in description list item.
-msgid "In the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> sidebar, find and click on \"Invoices\"."
-msgstr "Na barra lateral do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>, encontre e clique em \"Faturas\"."
+msgid "In the <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> sidebar, find and click on \"Invoices\"."
+msgstr "Na barra lateral do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a>, encontre e clique em \"Faturas\"."
 
 #. Found in description list item.
 msgid "Specify the frequency of invoice generation according to your preferences."
@@ -182,8 +182,8 @@ msgid "Usage"
 msgstr "Utilização"
 
 #. Found in faq list item.
-msgid "<a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> version 4.0 or latter installed and active."
-msgstr "Necessita ter o <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> 4.0 ou mais recente instalado e ativo."
+msgid "<a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> version 4.0 or latter installed and active."
+msgstr "Necessita ter o <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> 4.0 ou mais recente instalado e ativo."
 
 #. Found in faq list item.
 msgid "This plugin is released under a GPL license."
@@ -214,8 +214,8 @@ msgid "In installed plugins look for the 'add new' option in the header;"
 msgstr "Em plugins instalados procure por 'adicionar novo' no topo da página;"
 
 #. Found in installation paragraph.
-msgid "Look in the sidebar for the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> plugins area;"
-msgstr "Procure na barra lateral pela área de plugin do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>;"
+msgid "Look in the sidebar for the <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> plugins area;"
+msgstr "Procure na barra lateral pela área de plugin do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a>;"
 
 #. Found in description paragraph.
 msgid "You have created your first invoice with the Invoice Payment for WooCommerce plugin."
@@ -238,16 +238,16 @@ msgid "In the plugin options look for 'Add invoice';"
 msgstr "Nas opções do plugin procure por 'Adicionar fatura';"
 
 #. Found in description paragraph.
-msgid "Search the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> sidebar for 'Invoice Payment for WooCommerce';"
-msgstr "Procure na barra lateral do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> por 'Invoice Payment for WooCommerce';"
+msgid "Search the <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> sidebar for 'Invoice Payment for WooCommerce';"
+msgstr "Procure na barra lateral do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> por 'Invoice Payment for WooCommerce';"
 
 #. Found in description paragraph.
 msgid "<strong>User instructions</strong>"
 msgstr "<strong>Instruções do usuário</strong>"
 
 #. Found in description paragraph.
-msgid "Link Invoice Payment for WooCommerce plugin is dependent on WooCommerce plugin, please make sure <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> is installed and properly configured before starting Invoice Payment for WooCommerce installation."
-msgstr "O plugin Link de Pagamento de Faturas para WooCommerce depende do plugin WooCommerce. Por favor, certifique-se de que o <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> está instalado e devidamente configurado antes de iniciar a instalação do Link Invoice Payment para WooCommerce."
+msgid "Link Invoice Payment for WooCommerce plugin is dependent on WooCommerce plugin, please make sure <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> is installed and properly configured before starting Invoice Payment for WooCommerce installation."
+msgstr "O plugin Link de Pagamento de Faturas para WooCommerce depende do plugin WooCommerce. Por favor, certifique-se de que o <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> está instalado e devidamente configurado antes de iniciar a instalação do Link Invoice Payment para WooCommerce."
 
 #. Found in description paragraph.
 msgid "<strong>Dependencies</strong>"

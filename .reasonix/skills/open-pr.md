@@ -70,7 +70,7 @@ Exemplo:
 ```markdown
 # Link Invoice Payment for WooCommerce
 Contribuidores: linknacional
-Link: https://www.linknacional.com.br/wordpress/
+Link: https://www.linknacional.com/wordpress/
 Tags: subscription, invoice, payment, recorrente, faturas
 Testado até: {TESTED_UP}
 Versão estável: {VERSION}
